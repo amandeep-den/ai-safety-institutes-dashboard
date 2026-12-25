@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>World AI Safety Institutes Dashboard</title>
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --panel: #ffffff;
+      --ink: #16232b;
+      --muted: #5c6c76;
+      --line: #dce3e8;
+      --ocean: #e8f1f6;
+      --land: #d8e3dd;
+      --land-line: #c2d1ca;
+      --accent: #0f4c5c;
+      --accent-soft: #e3eff2;
+      --shadow: 0 6px 24px rgba(18, 40, 52, 0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: var(--panel);
+      border-bottom: 1px solid var(--line);
+      padding: 14px 22px;
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    header h1 { margin: 0; font-size: 19px; letter-spacing: -0.01em; }
+    header p { margin: 0; color: var(--muted); font-size: 13px; }
+    .layout { display: flex; flex: 1; min-height: 0; }
+    aside {
+      width: 312px;
+      flex: none;
+      background: var(--panel);
+      border-right: 1px solid var(--line);
+      padding: 18px 18px 24px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .sidebar-title {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--muted);
+      font-weight: 700;
+    }
+    .filter-group { display: flex; flex-direction: column; gap: 5px; }
+    .filter-group label { font-size: 12.5px; font-weight: 600; color: #2b3b45; }
+    select, input[type="search"] {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: #fbfcfd;
+      color: var(--ink);
+      font: inherit;
+      font-size: 13px;
+    }
+    select { cursor: pointer; }
+    input[type="search"]::placeholder { color: #8a969d; }
+    select:focus-visible, input:focus-visible, button:focus-visible, .marker:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    .filter-actions {
+      margin-top: 4px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    #count { font-weight: 700; font-size: 13px; color: var(--accent); }
+    #clearAll {
+      border: 1px solid var(--line);
+      background: var(--panel);
+      color: var(--ink);
+      border-radius: 7px;
+      padding: 6px 11px;
+      font: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+    #clearAll:hover { background: var(--accent-soft); border-color: #b8d3da; }
+    main { flex: 1; position: relative; overflow: hidden; background: var(--ocean); }
+    #map { width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; }
+    #map.dragging { cursor: grabbing; }
+    #map .country { fill: var(--land); stroke: var(--land-line); stroke-width: 0.35; }
+    .marker { cursor: pointer; transition: opacity 0.15s ease; }
+    .marker.faded { opacity: 0.14; cursor: default; pointer-events: none; }
+    .marker .dot { stroke: #ffffff; stroke-width: 1.3; }
+    .marker .bubble { fill: var(--accent); stroke: #ffffff; stroke-width: 1.8; }
+    .marker .bubble-label {
+      fill: #ffffff;
+      font-size: 10px;
+      font-weight: 700;
+      text-anchor: middle;
+      dominant-baseline: central;
+      pointer-events: none;
+    }
+    .marker:hover .dot, .marker:hover .bubble { stroke-width: 2.4; }
+    .map-controls {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      z-index: 3;
+    }
+    .map-controls button {
+      width: 34px;
+      height: 34px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: rgba(255, 255, 255, 0.95);
+      color: var(--ink);
+      font-size: 17px;
+      line-height: 1;
+      cursor: pointer;
+      box-shadow: 0 2px 8px rgba(18, 40, 52, 0.08);
+    }
+    .map-controls button:hover { background: var(--accent-soft); }
+    #legend {
+      position: absolute;
+      left: 14px;
+      bottom: 14px;
+      background: rgba(255, 255, 255, 0.95);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 10px 12px;
+      box-shadow: 0 2px 10px rgba(18, 40, 52, 0.08);
+      z-index: 3;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+      max-width: calc(100% - 28px);
+    }
+    .legend-item { display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: #33454f; }
+    .swatch { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+    #tooltip {
+      position: absolute;
+      pointer-events: none;
+      background: #16232b;
+      color: #fff;
+      padding: 6px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      white-space: nowrap;
+      z-index: 8;
+      display: none;
+      box-shadow: var(--shadow);
+    }
+    #bubbleList, #detailCard {
+      position: absolute;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      box-shadow: var(--shadow);
+      z-index: 6;
+      display: none;
+      max-height: calc(100% - 40px);
+      overflow-y: auto;
+    }
+    #bubbleList { width: 290px; padding: 14px; }
+    #detailCard { width: 390px; padding: 18px 20px; right: 16px; top: 16px; }
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .card-head h2 { margin: 0; font-size: 15px; line-height: 1.3; }
+    .card-head h3 { margin: 0; font-size: 14px; line-height: 1.3; }
+    .close-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 19px;
+      line-height: 1;
+      cursor: pointer;
+      padding: 0 2px;
+      flex: none;
+    }
+    .close-btn:hover { color: var(--ink); }
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: #fff;
+      padding: 2px 7px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    .subtle { color: var(--muted); font-size: 12px; margin: 0 0 10px; }
+    .note {
+      background: #fff7e6;
+      border-left: 3px solid #d99b2b;
+      color: #6b4b12;
+      padding: 7px 10px;
+      font-size: 12px;
+      border-radius: 0 5px 5px 0;
+      margin: 8px 0 12px;
+    }
+    .org-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+    .org-list button {
+      width: 100%;
+      text-align: left;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: #fbfcfd;
+      padding: 8px 10px;
+      font: inherit;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .org-list button:hover { background: var(--accent-soft); border-color: #b8d3da; }
+    .org-list .org-name { font-weight: 600; font-size: 12.5px; color: var(--ink); }
+    .detail-section { margin-top: 13px; padding-top: 11px; border-top: 1px solid var(--line); }
+    .detail-section dt {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .detail-section dd { margin: 0 0 10px; font-size: 12.8px; }
+    .detail-section dd:last-child { margin-bottom: 0; }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 4px; }
+    .tag {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-radius: 4px;
+      padding: 2px 6px;
+      font-size: 11.5px;
+    }
+    a { color: var(--accent); word-break: break-all; }
+    #loading {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 14px;
+      z-index: 10;
+      background: var(--ocean);
+    }
+    @media (max-width: 820px) {
+      .layout { flex-direction: column; }
+      aside { width: 100%; max-height: 42vh; border-right: none; border-bottom: 1px solid var(--line); }
+      #detailCard { right: 8px; left: 8px; width: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>World AI Safety Institutes</h1>
+    <p>Interactive map of the global AI evaluation ecosystem</p>
+  </header>
+
+  <div class="layout">
+    <aside>
+      <div class="sidebar-title">Filter organisations</div>
+      <div class="filter-group">
+        <label for="searchName">Search organisation name</label>
+        <input id="searchName" type="search" placeholder="Type a name..." autocomplete="off">
+      </div>
+      <div id="filters"></div>
+      <div class="filter-actions">
+        <span id="count" aria-live="polite">Showing 0 of 0</span>
+        <button id="clearAll" type="button">Clear all</button>
+      </div>
+    </aside>
+
+    <main id="mapWrap">
+      <svg id="map" viewBox="0 0 1000 500" preserveAspectRatio="xMidYMid meet" role="img" aria-label="World map of AI safety and evaluation organisations">
+        <g id="viewport">
+          <g id="countries"></g>
+          <g id="markers"></g>
+        </g>
+      </svg>
+
+      <div class="map-controls">
+        <button id="zoomIn" type="button" title="Zoom in" aria-label="Zoom in">+</button>
+        <button id="zoomOut" type="button" title="Zoom out" aria-label="Zoom out">&minus;</button>
+        <button id="fitResults" type="button" title="Fit to results" aria-label="Fit to results">&#9634;</button>
+        <button id="zoomReset" type="button" title="Reset view" aria-label="Reset view">&#8634;</button>
+      </div>
+
+      <div id="legend"></div>
+      <div id="tooltip"></div>
+      <div id="bubbleList" role="dialog" aria-label="Organisations at this location"></div>
+      <div id="detailCard" role="dialog" aria-label="Organisation details"></div>
+      <div id="loading">Loading organisations…</div>
+    </main>
+  </div>
+
+  <script src="world.js"></script>
+  <script>
+    (function () {
+      "use strict";
+
+      const TYPE_COLORS = {
+        "Government": "#b8462f",
+        "Non-profit": "#2b7a78",
+        "University": "#3d5a99",
+        "Standards Body": "#8a6d3b",
+        "Company": "#6b4c9a",
+        "Research Institute": "#2f7d4f",
+        "Multilateral Organisation": "#2c3e50"
+      };
+
+      const FILTERS = [
+        { id: "country", label: "Country", get: o => o.country },
+        { id: "name", label: "Organisation Name", get: o => o.name },
+        { id: "organisationType", label: "Organisation Type", get: o => o.organisationType },
+        { id: "roles", label: "Role in AI Evaluation", get: o => o.roles },
+        { id: "evaluationTypes", label: "Evaluation Type", get: o => o.evaluationTypes },
+        { id: "focusAreas", label: "Evaluation Focus Areas", get: o => o.focusAreas },
+        { id: "evaluationStages", label: "Evaluation Stage", get: o => o.evaluationStages },
+        { id: "frameworks", label: "Standard Frameworks Used", get: o => o.frameworks }
+      ];
+
+      const DETAIL_FIELDS = [
+        { label: "Website Link", get: o => o.website, kind: "website" },
+        { label: "Geographic Coverage", get: o => o.geographicCoverage },
+        { label: "Role in AI Evaluation", get: o => o.roles, kind: "tags" },
+        { label: "Evaluation Type", get: o => o.evaluationTypes, kind: "tags" },
+        { label: "Evaluation Focus Areas", get: o => o.focusAreas, kind: "tags" },
+        { label: "Evaluation Stage", get: o => o.evaluationStages, kind: "tags" },
+        { label: "Standard Frameworks Used", get: o => o.frameworks, kind: "tags" },
+        { label: "Customer / Beneficiary", get: o => o.beneficiaries, kind: "tags" },
+        { label: "Funding Sources", get: o => o.fundingSources, kind: "tags" },
+        { label: "Known specific funders or customers", get: o => o.fundersOrCustomers },
+        { label: "Main Gaps Identified", get: o => o.mainGaps }
+      ];
+
+      const SVG_NS = "http://www.w3.org/2000/svg";
+      const map = document.getElementById("map");
+      const countriesEl = document.getElementById("countries");
+      const markersEl = document.getElementById("markers");
+      const filtersEl = document.getElementById("filters");
+      const countEl = document.getElementById("count");
+      const tooltip = document.getElementById("tooltip");
+      const bubbleList = document.getElementById("bubbleList");
+      const detailCard = document.getElementById("detailCard");
+      const mapWrap = document.getElementById("mapWrap");
+
+      let organisations = [];
+      let groups = [];
+      const selection = {};
+      let searchTerm = "";
+      let view = { x: 0, y: 0, w: 1000, h: 500 };
+
+      function el(tag, attrs, text) {
+        const node = document.createElementNS(SVG_NS, tag);
+        for (const [k, v] of Object.entries(attrs || {})) node.setAttribute(k, v);
+        if (text !== undefined) node.textContent = text;
+        return node;
+      }
+
+      function project(lon, lat) {
+        return { x: (lon + 180) / 360 * 1000, y: (90 - lat) / 180 * 500 };
+      }
+
+      function applyView() {
+        map.setAttribute("viewBox", `${view.x} ${view.y} ${view.w} ${view.h}`);
+        const scale = view.w / 1000;
+        markersEl.querySelectorAll(".marker").forEach(node => {
+          const isBubble = node.dataset.bubble === "1";
+          const base = isBubble ? (10 + Math.min(5, Number(node.dataset.matches) || 0)) : 4.4;
+          const r = base * scale;
+          const shape = node.querySelector(isBubble ? ".bubble" : ".dot");
+          shape.setAttribute("r", r.toFixed(2));
+          shape.setAttribute("stroke-width", (1.5 * scale).toFixed(2));
+          if (isBubble) {
+            const label = node.querySelector(".bubble-label");
+            label.setAttribute("font-size", (10 * scale).toFixed(2));
+          }
+        });
+      }
+
+      function zoom(factor, cx, cy) {
+        const newW = Math.max(120, Math.min(1000, view.w * factor));
+        const newH = newW * 0.5;
+        const ratio = newW / view.w;
+        view.x = cx - (cx - view.x) * ratio;
+        view.y = cy - (cy - view.y) * ratio;
+        view.w = newW;
+        view.h = newH;
+        view.x = Math.max(-40, Math.min(1040 - view.w, view.x));
+        view.y = Math.max(-20, Math.min(520 - view.h, view.y));
+        applyView();
+      }
+
+      function fitToResults() {
+        const points = groups
+          .filter(g => g.items.some(matchesFilter))
+          .map(g => project(g.lon, g.lat));
+        if (points.length === 0) return;
+        if (points.length === 1) {
+          view = { x: Math.max(0, points[0].x - 150), y: Math.max(0, points[0].y - 75), w: 300, h: 150 };
+          applyView();
+          return;
+        }
+        let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+        points.forEach(p => { minX = Math.min(minX, p.x); minY = Math.min(minY, p.y); maxX = Math.max(maxX, p.x); maxY = Math.max(maxY, p.y); });
+        const pad = 40;
+        minX -= pad; minY -= pad; maxX += pad; maxY += pad;
+        let w = Math.max(120, maxX - minX);
+        let h = Math.max(60, maxY - minY);
+        const ratio = 1000 / 500;
+        if (w / h > ratio) { h = w / ratio; } else { w = h * ratio; }
+        const cx = (minX + maxX) / 2;
+        const cy = (minY + maxY) / 2;
+        view = { x: Math.max(-40, cx - w / 2), y: Math.max(-20, cy - h / 2), w: Math.min(1000, w), h: Math.min(500, h) };
+        view.w = Math.min(1000, w);
+        view.h = view.w * 0.5;
+        view.x = Math.max(-40, Math.min(1040 - view.w, cx - view.w / 2));
+        view.y = Math.max(-20, Math.min(520 - view.h, cy - view.h / 2));
+        applyView();
+      }
+
+      function svgCoords(evt) {
+        const rect = map.getBoundingClientRect();
+        const scale = Math.min(rect.width / view.w, rect.height / view.h);
+        const offsetX = (rect.width - view.w * scale) / 2;
+        const offsetY = (rect.height - view.h * scale) / 2;
+        return {
+          x: view.x + (evt.clientX - rect.left - offsetX) / scale,
+          y: view.y + (evt.clientY - rect.top - offsetY) / scale
+        };
+      }
+
+      function matchesFilter(o, overrides) {
+        const opts = overrides || {};
+        if (searchTerm && !(o.name || "").toLowerCase().includes(searchTerm.toLowerCase())) return false;
+        return FILTERS.every(f => {
+          const chosen = Object.prototype.hasOwnProperty.call(opts, f.id) ? opts[f.id] : selection[f.id];
+          if (!chosen) return true;
+          const value = f.get(o);
+          return Array.isArray(value) ? value.includes(chosen) : value === chosen;
+        });
+      }
+
+      function countForFilterOption(filterId, optionValue) {
+        return organisations.filter(o => matchesFilter(o, { [filterId]: optionValue })).length;
+      }
+
+      function locationLabel(g) {
+        if (g.items.every(o => o.locationPrecision === "country")) {
+          return g.items[0].country + " (country level)";
+        }
+        const cityItem = g.items.find(o => o.locationPrecision === "city" && o.location);
+        return cityItem ? cityItem.location : g.items[0].country;
+      }
+
+      function showTooltip(evt, text) {
+        const rect = mapWrap.getBoundingClientRect();
+        tooltip.textContent = text;
+        tooltip.style.display = "block";
+        const left = Math.min(rect.width - tooltip.offsetWidth - 10, evt.clientX - rect.left + 12);
+        const top = Math.max(8, evt.clientY - rect.top - 34);
+        tooltip.style.left = Math.max(8, left) + "px";
+        tooltip.style.top = top + "px";
+      }
+
+      function hideTooltip() { tooltip.style.display = "none"; }
+
+      function renderMarkers() {
+        markersEl.innerHTML = "";
+        let totalMatches = 0;
+
+        groups.forEach(g => {
+          const matching = g.items.filter(matchesFilter);
+          totalMatches += matching.length;
+          const isBubble = matching.length > 1;
+          const active = matching.length > 0;
+          const pos = project(g.lon, g.lat);
+          const node = el("g", {
+            class: "marker" + (active ? "" : " faded"),
+            tabindex: active ? "0" : "-1",
+            role: "button",
+            "aria-label": isBubble
+              ? `${matching.length} ${matching.length === 1 ? "organisation" : "organisations"} at ${locationLabel(g)}`
+              : (matching[0] || g.items[0]).name,
+            "data-bubble": isBubble ? "1" : "0",
+            "data-matches": matching.length
+          });
+
+          if (isBubble) {
+            node.appendChild(el("circle", { class: "bubble", cx: pos.x, cy: pos.y, r: 11 }));
+            node.appendChild(el("text", { class: "bubble-label", x: pos.x, y: pos.y }, String(matching.length)));
+          } else {
+            const org = matching[0] || g.items[0];
+            node.appendChild(el("circle", {
+              class: "dot",
+              cx: pos.x,
+              cy: pos.y,
+              r: 4.4,
+              fill: TYPE_COLORS[org.organisationType] || "#0f4c5c"
+            }));
+          }
+
+          const label = isBubble
+            ? `${matching.length} ${matching.length === 1 ? "organisation" : "organisations"} - ${locationLabel(g)}`
+            : `${(matching[0] || g.items[0]).name} - ${locationLabel(g)}`;
+          node.addEventListener("mousemove", e => { if (active) showTooltip(e, label); });
+          node.addEventListener("mouseleave", hideTooltip);
+          if (active) {
+            node.addEventListener("click", e => {
+              e.stopPropagation();
+              hideTooltip();
+              if (isBubble) openBubbleList(g, matching, e);
+              else openDetail(matching[0]);
+            });
+            node.addEventListener("keydown", e => {
+              if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                if (isBubble) openBubbleList(g, matching, e);
+                else openDetail(matching[0]);
+              }
+            });
+          }
+          markersEl.appendChild(node);
+        });
+
+        countEl.textContent = `Showing ${totalMatches} of ${organisations.length}`;
+        applyView();
+      }
+
+      function renderFilters() {
+        filtersEl.innerHTML = "";
+        FILTERS.forEach(f => {
+          const wrap = document.createElement("div");
+          wrap.className = "filter-group";
+          const label = document.createElement("label");
+          label.textContent = f.label;
+          label.htmlFor = "filter-" + f.id;
+          const select = document.createElement("select");
+          select.id = "filter-" + f.id;
+          select.addEventListener("change", () => {
+            selection[f.id] = select.value || "";
+            bubbleList.style.display = "none";
+            renderMarkers();
+            refreshFilterCounts();
+          });
+          wrap.append(label, select);
+          filtersEl.appendChild(wrap);
+        });
+        refreshFilterCounts();
+      }
+
+      function refreshFilterCounts() {
+        FILTERS.forEach(f => {
+          const select = document.getElementById("filter-" + f.id);
+          if (!select) return;
+          const current = selection[f.id] || "";
+          const values = new Set();
+          organisations.forEach(o => {
+            const v = f.get(o);
+            if (Array.isArray(v)) v.forEach(x => values.add(x));
+            else if (v) values.add(v);
+          });
+
+          const options = [];
+          const allCount = countForFilterOption(f.id, "");
+          options.push({ value: "", label: `All (${allCount})` });
+
+          [...values].sort((a, b) => a.localeCompare(b)).forEach(v => {
+            const n = countForFilterOption(f.id, v);
+            if (n > 0 || v === current) {
+              options.push({ value: v, label: `${v} (${n})` });
+            }
+          });
+
+          select.innerHTML = "";
+          options.forEach(optData => {
+            const opt = document.createElement("option");
+            opt.value = optData.value;
+            opt.textContent = optData.label;
+            if (optData.value === current) opt.selected = true;
+            select.appendChild(opt);
+          });
+        });
+      }
+
+      function renderLegend() {
+        const legend = document.getElementById("legend");
+        Object.entries(TYPE_COLORS).forEach(([type, color]) => {
+          const item = document.createElement("div");
+          item.className = "legend-item";
+          const swatch = document.createElement("span");
+          swatch.className = "swatch";
+          swatch.style.background = color;
+          item.append(swatch, document.createTextNode(type));
+          legend.appendChild(item);
+        });
+      }
+
+      function badgeFor(type) {
+        const b = document.createElement("span");
+        b.className = "badge";
+        b.style.background = TYPE_COLORS[type] || "#0f4c5c";
+        b.textContent = type;
+        return b;
+      }
+
+      function closeButtons(container) {
+        container.querySelectorAll(".close-btn").forEach(btn => btn.addEventListener("click", () => {
+          container.style.display = "none";
+        }));
+      }
+
+      function openBubbleList(group, matching, evt) {
+        detailCard.style.display = "none";
+        bubbleList.innerHTML = "";
+        const head = document.createElement("div");
+        head.className = "card-head";
+        const title = document.createElement("h3");
+        title.textContent = `${locationLabel(group)} (${matching.length})`;
+        const close = document.createElement("button");
+        close.className = "close-btn";
+        close.type = "button";
+        close.setAttribute("aria-label", "Close list");
+        close.textContent = "×";
+        head.append(title, close);
+        bubbleList.appendChild(head);
+
+        const precisionNote = document.createElement("p");
+        precisionNote.className = "subtle";
+        precisionNote.textContent = group.items.some(o => o.locationPrecision === "country")
+          ? "Country-level location - exact city not known"
+          : "Organisations at this location";
+        bubbleList.appendChild(precisionNote);
+
+        const list = document.createElement("ul");
+        list.className = "org-list";
+        matching.forEach(org => {
+          const li = document.createElement("li");
+          const btn = document.createElement("button");
+          btn.type = "button";
+          const name = document.createElement("span");
+          name.className = "org-name";
+          name.textContent = org.name;
+          btn.append(name, badgeFor(org.organisationType));
+          btn.addEventListener("click", () => openDetail(org));
+          li.appendChild(btn);
+          list.appendChild(li);
+        });
+        bubbleList.appendChild(list);
+        closeButtons(bubbleList);
+
+        const rect = mapWrap.getBoundingClientRect();
+        const anchor = svgCoords(evt);
+        const px = (anchor.x - view.x) / view.w * rect.width;
+        const py = (anchor.y - view.y) / view.h * rect.height;
+        bubbleList.style.display = "block";
+        bubbleList.style.left = Math.max(10, Math.min(rect.width - 300, px + 16)) + "px";
+        bubbleList.style.top = Math.max(10, Math.min(rect.height - 260, py - 40)) + "px";
+      }
+
+      function openDetail(org) {
+        bubbleList.style.display = "none";
+        detailCard.innerHTML = "";
+        const head = document.createElement("div");
+        head.className = "card-head";
+        const title = document.createElement("h2");
+        title.textContent = org.name;
+        const close = document.createElement("button");
+        close.className = "close-btn";
+        close.type = "button";
+        close.setAttribute("aria-label", "Close details");
+        close.textContent = "×";
+        head.append(title, close);
+        detailCard.appendChild(head);
+
+        const meta = document.createElement("div");
+        meta.append(badgeFor(org.organisationType), document.createTextNode("  " + (org.location || org.country)));
+        detailCard.appendChild(meta);
+
+        if (org.locationPrecision === "country") {
+          const note = document.createElement("div");
+          note.className = "note";
+          note.textContent = "Exact city not known - plotted at country level (" + org.country + ").";
+          detailCard.appendChild(note);
+        }
+
+        DETAIL_FIELDS.forEach(field => {
+          const value = field.get(org);
+          if (!value || (Array.isArray(value) && value.length === 0)) return;
+          const section = document.createElement("dl");
+          section.className = "detail-section";
+          const dt = document.createElement("dt");
+          dt.textContent = field.label;
+          const dd = document.createElement("dd");
+          if (field.kind === "tags") {
+            const tags = document.createElement("div");
+            tags.className = "tag-list";
+            value.forEach(t => {
+              const tag = document.createElement("span");
+              tag.className = "tag";
+              tag.textContent = t;
+              tags.appendChild(tag);
+            });
+            dd.appendChild(tags);
+          } else if (field.kind === "website" && /^https?:\/\//i.test(value)) {
+            const a = document.createElement("a");
+            a.href = value;
+            a.target = "_blank";
+            a.rel = "noopener noreferrer";
+            a.textContent = value;
+            dd.appendChild(a);
+          } else {
+            dd.textContent = value;
+          }
+          section.append(dt, dd);
+          detailCard.appendChild(section);
+        });
+        closeButtons(detailCard);
+        detailCard.style.display = "block";
+      }
+
+      function init(data) {
+        organisations = data.organisations;
+        const byPoint = new Map();
+        organisations.forEach(o => {
+          const key = `${o.lat.toFixed(2)},${o.lon.toFixed(2)}`;
+          if (!byPoint.has(key)) {
+            byPoint.set(key, { lat: o.lat, lon: o.lon, items: [] });
+          }
+          byPoint.get(key).items.push(o);
+        });
+        groups = [...byPoint.values()];
+
+        (WORLD_COUNTRIES || []).forEach(c => countriesEl.appendChild(el("path", { class: "country", d: c.d })));
+        renderLegend();
+        renderFilters();
+        renderMarkers();
+        document.getElementById("loading").style.display = "none";
+      }
+
+      // Zoom and pan
+      map.addEventListener("wheel", e => {
+        e.preventDefault();
+        const p = svgCoords(e);
+        zoom(e.deltaY < 0 ? 0.86 : 1.16, p.x, p.y);
+      }, { passive: false });
+
+      let drag = null;
+      map.addEventListener("pointerdown", e => {
+        if (e.target.closest(".marker")) return;
+        drag = { startX: e.clientX, startY: e.clientY, viewX: view.x, viewY: view.y };
+        map.classList.add("dragging");
+        map.setPointerCapture(e.pointerId);
+        bubbleList.style.display = "none";
+      });
+      map.addEventListener("pointermove", e => {
+        if (!drag) return;
+        const rect = map.getBoundingClientRect();
+        const scale = Math.min(rect.width / view.w, rect.height / view.h);
+        view.x = drag.viewX - (e.clientX - drag.startX) / scale;
+        view.y = drag.viewY - (e.clientY - drag.startY) / scale;
+        applyView();
+      });
+      function endDrag() { drag = null; map.classList.remove("dragging"); }
+      map.addEventListener("pointerup", endDrag);
+      map.addEventListener("pointercancel", endDrag);
+
+      document.getElementById("zoomIn").addEventListener("click", () => zoom(0.7, view.x + view.w / 2, view.y + view.h / 2));
+      document.getElementById("zoomOut").addEventListener("click", () => zoom(1.4, view.x + view.w / 2, view.y + view.h / 2));
+      document.getElementById("zoomReset").addEventListener("click", () => { view = { x: 0, y: 0, w: 1000, h: 500 }; applyView(); });
+      document.getElementById("fitResults").addEventListener("click", fitToResults);
+      document.getElementById("searchName").addEventListener("input", (e) => {
+        searchTerm = e.target.value.trim();
+        bubbleList.style.display = "none";
+        renderMarkers();
+        refreshFilterCounts();
+      });
+      document.getElementById("clearAll").addEventListener("click", () => {
+        FILTERS.forEach(f => {
+          selection[f.id] = "";
+          const sel = document.getElementById("filter-" + f.id);
+          if (sel) sel.value = "";
+        });
+        searchTerm = "";
+        document.getElementById("searchName").value = "";
+        bubbleList.style.display = "none";
+        renderMarkers();
+        refreshFilterCounts();
+      });
+      document.addEventListener("keydown", e => {
+        if (e.key === "Escape") { bubbleList.style.display = "none"; detailCard.style.display = "none"; }
+      });
+
+      fetch("/api/organisations")
+        .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+        .then(init)
+        .catch(err => {
+          document.getElementById("loading").textContent = "Could not load organisations from the MongoDB API (" + err.message + ")";
+        });
+    })();
+  </script>
+</body>
+</html>

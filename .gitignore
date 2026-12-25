@@ -1,0 +1,10 @@
+# Secrets - never commit MongoDB credentials
+.env
+.env.*
+
+# Local MongoDB database files and logs
+data/mongodb/
+
+# Python bytecode
+__pycache__/
+*.pyc

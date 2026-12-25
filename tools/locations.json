@@ -1,0 +1,374 @@
+{
+  "": {
+    "country": "USA",
+    "lat": 39.8283,
+    "lon": -98.5795,
+    "locationPrecision": "country"
+  },
+  "Baltimore, MD, USA": {
+    "country": "USA",
+    "lat": 39.2904,
+    "lon": -76.6122,
+    "locationPrecision": "city"
+  },
+  "Beijing, China": {
+    "country": "China",
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "locationPrecision": "city"
+  },
+  "Berkeley, CA, USA": {
+    "country": "USA",
+    "lat": 37.8715,
+    "lon": -122.273,
+    "locationPrecision": "city"
+  },
+  "Berlin, Germany": {
+    "country": "Germany",
+    "lat": 52.52,
+    "lon": 13.405,
+    "locationPrecision": "city"
+  },
+  "Bonn, Germany": {
+    "country": "Germany",
+    "lat": 50.7374,
+    "lon": 7.0982,
+    "locationPrecision": "city"
+  },
+  "Brazil": {
+    "country": "Brazil",
+    "lat": -14.235,
+    "lon": -51.9253,
+    "locationPrecision": "country"
+  },
+  "Brussels, Belgium": {
+    "country": "Belgium",
+    "lat": 50.8503,
+    "lon": 4.3517,
+    "locationPrecision": "city"
+  },
+  "Cambridge, MA, USA": {
+    "country": "USA",
+    "lat": 42.3736,
+    "lon": -71.1097,
+    "locationPrecision": "city"
+  },
+  "Cambridge, UK": {
+    "country": "UK",
+    "lat": 52.2053,
+    "lon": 0.1218,
+    "locationPrecision": "city"
+  },
+  "Canada": {
+    "country": "Canada",
+    "lat": 56.1304,
+    "lon": -106.3468,
+    "locationPrecision": "country"
+  },
+  "China": {
+    "country": "China",
+    "lat": 35.8617,
+    "lon": 104.1954,
+    "locationPrecision": "country"
+  },
+  "Copenhagen, Denmark": {
+    "country": "Denmark",
+    "lat": 55.6761,
+    "lon": 12.5683,
+    "locationPrecision": "city"
+  },
+  "Daejeon, South Korea": {
+    "country": "South Korea",
+    "lat": 36.3504,
+    "lon": 127.3845,
+    "locationPrecision": "city"
+  },
+  "Distributed, registered in the USA": {
+    "country": "USA",
+    "lat": 39.8283,
+    "lon": -98.5795,
+    "locationPrecision": "country"
+  },
+  "Framingham, Massachusetts, United States": {
+    "country": "USA",
+    "lat": 42.2793,
+    "lon": -71.4162,
+    "locationPrecision": "city"
+  },
+  "France ( Webisite underconstruction)": {
+    "country": "France",
+    "lat": 46.6034,
+    "lon": 1.8883,
+    "locationPrecision": "country"
+  },
+  "Gaithersburg, Maryland, United States": {
+    "country": "USA",
+    "lat": 39.136,
+    "lon": -77.2019,
+    "locationPrecision": "city"
+  },
+  "Geneva, Switzerland": {
+    "country": "Switzerland",
+    "lat": 46.2044,
+    "lon": 6.1432,
+    "locationPrecision": "city"
+  },
+  "Global, remote (OWASP Foundation, USA)": {
+    "country": "USA",
+    "lat": 39.8283,
+    "lon": -98.5795,
+    "locationPrecision": "country"
+  },
+  "Hague, Netherland": {
+    "country": "Netherlands",
+    "lat": 52.0705,
+    "lon": 4.3007,
+    "locationPrecision": "city"
+  },
+  "Japan": {
+    "country": "Japan",
+    "lat": 36.2048,
+    "lon": 138.2529,
+    "locationPrecision": "country"
+  },
+  "Jerusalem, Israel": {
+    "country": "Israel",
+    "lat": 31.7683,
+    "lon": 35.2137,
+    "locationPrecision": "city"
+  },
+  "La Muette, France": {
+    "country": "France",
+    "lat": 46.6034,
+    "lon": 1.8883,
+    "locationPrecision": "country"
+  },
+  "London, UK": {
+    "country": "UK",
+    "lat": 51.5072,
+    "lon": -0.1276,
+    "locationPrecision": "city"
+  },
+  "London, United Kingdom": {
+    "country": "UK",
+    "lat": 51.5072,
+    "lon": -0.1276,
+    "locationPrecision": "city"
+  },
+  "Montreal, QC, Canada": {
+    "country": "Canada",
+    "lat": 45.5019,
+    "lon": -73.5674,
+    "locationPrecision": "city"
+  },
+  "Nairobi, Kenya": {
+    "country": "Kenya",
+    "lat": -1.2921,
+    "lon": 36.8219,
+    "locationPrecision": "city"
+  },
+  "New Delhi, India": {
+    "country": "India",
+    "lat": 28.6139,
+    "lon": 77.209,
+    "locationPrecision": "city"
+  },
+  "New York, NY, USA": {
+    "country": "USA",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "locationPrecision": "city"
+  },
+  "New York, USA": {
+    "country": "USA",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "locationPrecision": "city"
+  },
+  "Oxford, UK": {
+    "country": "UK",
+    "lat": 51.752,
+    "lon": -1.2577,
+    "locationPrecision": "city"
+  },
+  "Palo Alto, USA": {
+    "country": "USA",
+    "lat": 37.4419,
+    "lon": -122.143,
+    "locationPrecision": "city"
+  },
+  "Paris, France": {
+    "country": "France",
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "locationPrecision": "city"
+  },
+  "Piscataway, New Jersey, United States": {
+    "country": "USA",
+    "lat": 40.569,
+    "lon": -74.4624,
+    "locationPrecision": "city"
+  },
+  "Pittsburgh, PA, USA": {
+    "country": "USA",
+    "lat": 40.4406,
+    "lon": -79.9959,
+    "locationPrecision": "city"
+  },
+  "Princeton, NJ, USA": {
+    "country": "USA",
+    "lat": 40.3573,
+    "lon": -74.6672,
+    "locationPrecision": "city"
+  },
+  "San Francisco, CA, USA": {
+    "country": "USA",
+    "lat": 37.7749,
+    "lon": -122.4194,
+    "locationPrecision": "city"
+  },
+  "San Francisco, California, United States": {
+    "country": "USA",
+    "lat": 37.7749,
+    "lon": -122.4194,
+    "locationPrecision": "city"
+  },
+  "San Francisco, USA": {
+    "country": "USA",
+    "lat": 37.7749,
+    "lon": -122.4194,
+    "locationPrecision": "city"
+  },
+  "Santa Monica, CA, USA": {
+    "country": "USA",
+    "lat": 34.0195,
+    "lon": -118.4912,
+    "locationPrecision": "city"
+  },
+  "Seattle, Washington, United States": {
+    "country": "USA",
+    "lat": 47.6062,
+    "lon": -122.3321,
+    "locationPrecision": "city"
+  },
+  "Seongnam, South Korea": {
+    "country": "South Korea",
+    "lat": 37.42,
+    "lon": 127.1265,
+    "locationPrecision": "city"
+  },
+  "Singapore": {
+    "country": "Singapore",
+    "lat": 1.3521,
+    "lon": 103.8198,
+    "locationPrecision": "city"
+  },
+  "Singapore, Singapore": {
+    "country": "Singapore",
+    "lat": 1.3521,
+    "lon": 103.8198,
+    "locationPrecision": "city"
+  },
+  "Sophia Antipolis, France": {
+    "country": "France",
+    "lat": 43.612,
+    "lon": 7.047,
+    "locationPrecision": "city"
+  },
+  "South Korea": {
+    "country": "South Korea",
+    "lat": 35.9078,
+    "lon": 127.7669,
+    "locationPrecision": "country"
+  },
+  "Stanford, CA, USA": {
+    "country": "USA",
+    "lat": 37.4275,
+    "lon": -122.1697,
+    "locationPrecision": "city"
+  },
+  "Taiwan": {
+    "country": "Taiwan",
+    "lat": 23.6978,
+    "lon": 120.9605,
+    "locationPrecision": "country"
+  },
+  "Toronto, Canada": {
+    "country": "Canada",
+    "lat": 43.6532,
+    "lon": -79.3832,
+    "locationPrecision": "city"
+  },
+  "Toronto, ON, Canada": {
+    "country": "Canada",
+    "lat": 43.6532,
+    "lon": -79.3832,
+    "locationPrecision": "city"
+  },
+  "USA": {
+    "country": "USA",
+    "lat": 39.8283,
+    "lon": -98.5795,
+    "locationPrecision": "country"
+  },
+  "United Kingdom": {
+    "country": "UK",
+    "lat": 55.3781,
+    "lon": -3.436,
+    "locationPrecision": "country"
+  },
+  "United States": {
+    "country": "USA",
+    "lat": 39.8283,
+    "lon": -98.5795,
+    "locationPrecision": "country"
+  },
+  "Urbana, IL, USA": {
+    "country": "USA",
+    "lat": 40.1106,
+    "lon": -88.2073,
+    "locationPrecision": "city"
+  },
+  "Valencia, Spain": {
+    "country": "Spain",
+    "lat": 39.4699,
+    "lon": -0.3763,
+    "locationPrecision": "city"
+  },
+  "Wakefield, Massachusetts, United States": {
+    "country": "USA",
+    "lat": 42.497,
+    "lon": -71.0731,
+    "locationPrecision": "city"
+  },
+  "Warrendale, Pennsylvania, United States": {
+    "country": "USA",
+    "lat": 40.6284,
+    "lon": -80.0931,
+    "locationPrecision": "city"
+  },
+  "Washington DC, USA": {
+    "country": "USA",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "locationPrecision": "city"
+  },
+  "Washington, D.C., United States": {
+    "country": "USA",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "locationPrecision": "city"
+  },
+  "Woburn, Massachusetts, United States": {
+    "country": "USA",
+    "lat": 42.4801,
+    "lon": -71.1523,
+    "locationPrecision": "city"
+  },
+  "Moscow, Russia": {
+    "country": "Russia",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "locationPrecision": "city"
+  }
+}

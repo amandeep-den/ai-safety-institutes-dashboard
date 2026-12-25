@@ -1,0 +1,3807 @@
+{
+  "metadata": {
+    "source": "data/source.csv",
+    "sourceRows": 88,
+    "organisationCount": 87,
+    "dropped": [
+      {
+        "name": "OWASP GenAI Security Project",
+        "organisationType": "Standards Body",
+        "reason": "duplicate organisation"
+      }
+    ],
+    "locationPrecision": {
+      "city": 69,
+      "country": 18
+    }
+  },
+  "organisations": [
+    {
+      "name": "METR",
+      "organisationType": "Non-profit",
+      "website": "https://metr.org",
+      "location": "Berkeley, CA, USA",
+      "country": "USA",
+      "lat": 37.8715,
+      "lon": -122.273,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Evaluator",
+        "Researcher"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Human evaluation",
+        "Red teaming"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Alignment",
+        "Robustness",
+        "Human Oversight"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Model Validation"
+      ],
+      "frameworks": [
+        "Internal Frameworks",
+        "Frontier AI Safety Commitments",
+        "STREAM",
+        "AEF-1"
+      ],
+      "beneficiaries": [
+        "Frontier AI Companies",
+        "Government",
+        "Regulators"
+      ],
+      "fundingSources": [
+        "Philanthropy"
+      ],
+      "fundersOrCustomers": "The Audacious Project (housed at TED), Sijbrandij Foundation, Pew Charitable Trusts, Schmidt Sciences, Packard Foundation, Longview Philanthropy, Survival and Flourishing Fund. Technical assistance contract with the European AI Office. Has piloted frontier risk assessments with OpenAI, Anthropic, Google DeepMind, Meta and Amazon",
+      "mainGaps": "Depends on voluntary pre-deployment access granted by developers; task-based autonomy evaluations may not capture context-specific deployment harms"
+    },
+    {
+      "name": "Transluce",
+      "organisationType": "Non-profit",
+      "website": "https://transluce.org",
+      "location": "San Francisco, CA, USA",
+      "country": "USA",
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Evaluator",
+        "Tool Developer",
+        "Researcher"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Transparency",
+        "Human Oversight",
+        "Trustworthiness"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Post-deployment Audit",
+        "Monitoring"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Frontier AI Companies",
+        "General Public",
+        "Developers"
+      ],
+      "fundingSources": [
+        "Philanthropy"
+      ],
+      "fundersOrCustomers": "Transluce's core philanthropic funding is provided by Coefficient Giving (Open Philanthropy) and the Survival and Flourishing Fund (SFF).",
+      "mainGaps": "Independent evaluators lack guaranteed access to models and internal information, which AEF-1 was written to address"
+    },
+    {
+      "name": "AVERI (AI Verification and Evaluation Research Institute)",
+      "organisationType": "Non-profit",
+      "website": "https://www.averi.org",
+      "location": "United States",
+      "country": "USA",
+      "lat": 39.8283,
+      "lon": -98.5795,
+      "locationPrecision": "country",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Auditor",
+        "Standards Developer",
+        "Policy Organisation"
+      ],
+      "evaluationTypes": [
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Accountability",
+        "Transparency"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Post-deployment Audit"
+      ],
+      "frameworks": [
+        "Internal Frameworks",
+        "Frontier AI Safety Commitments"
+      ],
+      "beneficiaries": [
+        "Frontier AI Companies",
+        "Regulators",
+        "Government"
+      ],
+      "fundingSources": [
+        "Philanthropy"
+      ],
+      "fundersOrCustomers": "Geoff Ralston, Good Forever Foundation, Fathom, Halcyon Futures, Sympatico Ventures. API credits donated by Amazon, Anthropic and Google DeepMind. Reported raising USD 7.5m toward a USD 13m goal at launch",
+      "mainGaps": "Frontier auditing needs deep, secure access to non-public information that developers are not currently required to provide"
+    },
+    {
+      "name": "Apollo Research",
+      "organisationType": "Non-profit",
+      "website": "https://www.apolloresearch.ai",
+      "location": "London, UK",
+      "country": "UK",
+      "lat": 51.5072,
+      "lon": -0.1276,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Evaluator",
+        "Researcher"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Red teaming"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Alignment",
+        "Trustworthiness",
+        "Human Oversight"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Model Validation"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Frontier AI Companies",
+        "Government"
+      ],
+      "fundingSources": [
+        "Philanthropy"
+      ],
+      "fundersOrCustomers": "Their core philanthropic backer is Longview Philanthropy, alongside grants from the Survival and Flourishing Fund. Your note regarding their role as a paid embedded evaluator for Meta's Preparedness framework is entirely accurate and should be kept.",
+      "mainGaps": "Deception and scheming evaluations are hard to validate externally; evaluation awareness in frontier models is degrading the reliability of public adversarial testing"
+    },
+    {
+      "name": "Palisade Research",
+      "organisationType": "Non-profit",
+      "website": "https://palisaderesearch.org",
+      "location": "San Francisco, CA, USA",
+      "country": "USA",
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Researcher",
+        "Advocacy",
+        "Evaluator"
+      ],
+      "evaluationTypes": [
+        "Red teaming",
+        "Simulation based testing"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Human Oversight",
+        "Robustness"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Application Testing"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Government",
+        "Regulators",
+        "General Public"
+      ],
+      "fundingSources": [
+        "Philanthropy"
+      ],
+      "fundersOrCustomers": "Coefficient Giving (formerly Open Philanthropy), two general support grants of approx USD 2.12m and USD 1.68m. Survival and Flourishing Fund, SFF-2025 grant of USD 1,133,000, run as a 1:1 donation match. Source: grantmaking.aisafety.com and palisaderesearch.org 2026 fundraiser page",
+      "mainGaps": "Demonstration-led work is aimed at policymaker persuasion rather than repeatable assurance for deployers"
+    },
+    {
+      "name": "Apart Research",
+      "organisationType": "Non-profit",
+      "website": "https://www.apartresearch.com",
+      "location": "Distributed, registered in the USA",
+      "country": "USA",
+      "lat": 39.8283,
+      "lon": -98.5795,
+      "locationPrecision": "country",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Researcher",
+        "Community Building",
+        "Training"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Red teaming"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Alignment",
+        "Robustness"
+      ],
+      "evaluationStages": [
+        "Model Validation",
+        "Pre-deployment"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Academia",
+        "Developers"
+      ],
+      "fundingSources": [
+        "Philanthropy"
+      ],
+      "fundersOrCustomers": "The Survival and Flourishing Fund,Open Philanthropy (via individual grants),Lambda Labs,Manifund & Crowdfunding",
+      "mainGaps": "Sprint and hackathon output is high volume but variable in depth and rarely followed through to deployed-system assurance"
+    },
+    {
+      "name": "SecureBio",
+      "organisationType": "Non-profit",
+      "website": "https://securebio.org",
+      "location": "Cambridge, MA, USA",
+      "country": "USA",
+      "lat": 42.3736,
+      "lon": -71.1097,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Evaluator",
+        "Researcher"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Red teaming",
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Safety"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Model Validation"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Frontier AI Companies",
+        "Government"
+      ],
+      "fundingSources": [
+        "Philanthropy",
+        "Research Grants"
+      ],
+      "fundersOrCustomers": "SecureBio's primary funding comes via Coefficient Giving (Open Philanthropy), which provided them with multi-million dollar foundational grants for biosecurity and model-uplift evaluation.",
+      "mainGaps": "Highly domain specific, so findings do not generalise to other risk areas"
+    },
+    {
+      "name": "RAND Corporation (Technology and Security Policy Center)",
+      "organisationType": "Non-profit",
+      "website": "https://www.rand.org",
+      "location": "Santa Monica, CA, USA",
+      "country": "USA",
+      "lat": 34.0195,
+      "lon": -118.4912,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Researcher",
+        "Evaluator",
+        "Policy Organisation"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Accountability",
+        "Robustness"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Model Validation"
+      ],
+      "frameworks": [
+        "NIST AI RMF",
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Government",
+        "Regulators",
+        "Frontier AI Companies"
+      ],
+      "fundingSources": [
+        "Philanthropy",
+        "Government Grants"
+      ],
+      "fundersOrCustomers": "Partner with METR on Canary, a dangerous-capability monitoring effort catalysed by roughly USD 38m through The Audacious Project",
+      "mainGaps": "Policy-facing framing can sit at a distance from hands-on application-level testing"
+    },
+    {
+      "name": "Collective Intelligence Project",
+      "organisationType": "Non-profit",
+      "website": "https://www.cip.org",
+      "location": "San Francisco, CA, USA",
+      "country": "USA",
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Researcher",
+        "Community Building",
+        "Civil Society"
+      ],
+      "evaluationTypes": [
+        "Participatory evaluation",
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Cultural Context",
+        "Accountability",
+        "Human Oversight",
+        "Fairness"
+      ],
+      "evaluationStages": [
+        "Deployment Evaluation",
+        "Application Testing"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "General Public",
+        "Developers",
+        "NGOs"
+      ],
+      "fundingSources": [
+        "Philanthropy"
+      ],
+      "fundersOrCustomers": "Not published on its own site. Tracked by grantmaking.aisafety.com.Note: its Research Lead holds an OpenAI research grant, which the site describes as personal rather than organisational",
+      "mainGaps": "Participatory methods are resource intensive and hard to run at the cadence of frontier model releases"
+    },
+    {
+      "name": "Humane Intelligence",
+      "organisationType": "Non-profit",
+      "website": "https://www.humane-intelligence.org",
+      "location": "",
+      "country": "USA",
+      "lat": 39.8283,
+      "lon": -98.5795,
+      "locationPrecision": "country",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Evaluator",
+        "Community Building",
+        "Training",
+        "Advocacy"
+      ],
+      "evaluationTypes": [
+        "Participatory evaluation",
+        "Red teaming",
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Bias",
+        "Fairness",
+        "Accountability",
+        "Cultural Context",
+        "Toxicity"
+      ],
+      "evaluationStages": [
+        "Deployment Evaluation",
+        "Application Testing",
+        "Post-deployment Audit"
+      ],
+      "frameworks": [
+        "Internal Frameworks",
+        "UNESCO AI Ethics"
+      ],
+      "beneficiaries": [
+        "Government",
+        "NGOs",
+        "General Public",
+        "Frontier AI Companies"
+      ],
+      "fundingSources": [
+        "Philanthropy",
+        "Government Grants"
+      ],
+      "fundersOrCustomers": "Has run public red-teaming exercises with UNESCO, NIST and Singapore's IMDA",
+      "mainGaps": "Community red teaming produces rich qualitative signal that is hard to standardise or compare across exercises"
+    },
+    {
+      "name": "Ada Lovelace Institute",
+      "organisationType": "Non-profit",
+      "website": "https://www.adalovelaceinstitute.org",
+      "location": "London, UK",
+      "country": "UK",
+      "lat": 51.5072,
+      "lon": -0.1276,
+      "locationPrecision": "city",
+      "geographicCoverage": "Europe",
+      "roles": [
+        "Researcher",
+        "Policy Organisation",
+        "Advocacy"
+      ],
+      "evaluationTypes": [
+        "Participatory evaluation",
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Accountability",
+        "Transparency",
+        "Privacy",
+        "Fairness",
+        "Bias"
+      ],
+      "evaluationStages": [
+        "Post-deployment Audit",
+        "Deployment Evaluation"
+      ],
+      "frameworks": [
+        "EU AI Act",
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Regulators",
+        "Government",
+        "General Public",
+        "NGOs"
+      ],
+      "fundingSources": [
+        "Philanthropy"
+      ],
+      "fundersOrCustomers": "Established and funded by the Nuffield Foundation in 2018, which remains its principal funder. Partners with Data & Society on audit-regime research",
+      "mainGaps": "Works on audit methods and policy rather than running technical evaluations itself, so it fills a meta-level role in the ecosystem"
+    },
+    {
+      "name": "AI Now Institute",
+      "organisationType": "Non-profit",
+      "website": "https://ainowinstitute.org",
+      "location": "New York, NY, USA",
+      "country": "USA",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Researcher",
+        "Advocacy",
+        "Policy Organisation"
+      ],
+      "evaluationTypes": [
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Accountability",
+        "Bias",
+        "Fairness",
+        "Transparency"
+      ],
+      "evaluationStages": [
+        "Post-deployment Audit",
+        "Deployment Evaluation"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Regulators",
+        "NGOs",
+        "General Public"
+      ],
+      "fundingSources": [
+        "Philanthropy"
+      ],
+      "fundersOrCustomers": "Ford Foundation, Hewlett Foundation, MacArthur Foundation, Omidyar Network, Luminate, David and Lucile Packard Foundation, Global Fund for a New Economy. States it does not currently accept corporate donors, including technology companies, which is a useful independence marker. Source: ainowinstitute.org/about",
+      "mainGaps": "Critique and policy analysis rather than repeatable technical evaluation methods"
+    },
+    {
+      "name": "Data & Society Research Institute",
+      "organisationType": "Non-profit",
+      "website": "https://datasociety.net",
+      "location": "New York, NY, USA",
+      "country": "USA",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "locationPrecision": "city",
+      "geographicCoverage": "North America",
+      "roles": [
+        "Researcher",
+        "Civil Society"
+      ],
+      "evaluationTypes": [
+        "Participatory evaluation",
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Accountability",
+        "Fairness",
+        "Transparency",
+        "Cultural Context"
+      ],
+      "evaluationStages": [
+        "Deployment Evaluation",
+        "Post-deployment Audit"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "NGOs",
+        "Regulators",
+        "Academia"
+      ],
+      "fundingSources": [
+        "Philanthropy"
+      ],
+      "fundersOrCustomers": "Publishes a full funder list from 2013 onward. Major funders include Ford Foundation, MacArthur Foundation, Hewlett Foundation, Omidyar Network, Luminate, Open Society Foundations, Mozilla Foundation, Alfred P. Sloan Foundation, Packard Foundation, Siegel Family Endowment, Patrick J. McGovern Foundation, Humanity AI, and the National Science Foundation. Microsoft funded it in its early years, ending with a final grant in 2017. Source: datasociety.net/our-supporters",
+      "mainGaps": "Sociotechnical framing is influential but rarely converted into tooling deployers can use"
+    },
+    {
+      "name": "AI Forensics",
+      "organisationType": "Non-profit",
+      "website": "https://aiforensics.org",
+      "location": "Paris, France",
+      "country": "France",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "locationPrecision": "city",
+      "geographicCoverage": "Europe",
+      "roles": [
+        "Auditor",
+        "Advocacy",
+        "Researcher"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Misinformation",
+        "Election Integrity",
+        "Transparency",
+        "Accountability"
+      ],
+      "evaluationStages": [
+        "Post-deployment Audit",
+        "Monitoring",
+        "Deployment Evaluation"
+      ],
+      "frameworks": [
+        "EU AI Act",
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Regulators",
+        "General Public",
+        "NGOs"
+      ],
+      "fundingSources": [
+        "Philanthropy",
+        "Government Grants"
+      ],
+      "fundersOrCustomers": "Partner logos on its site indicate Mozilla, Luminate, Open Society Foundations, Civitates, SIDN Fund, and a European AI and Society Fund. The site labels these partners rather than funders, so the financial role of each is unconfirmed. VERIFY before publishing",
+      "mainGaps": "Adversarial scraping-based auditing is legally precarious and depends on platform access that can be withdrawn"
+    },
+    {
+      "name": "Algorithmic Justice League",
+      "organisationType": "Non-profit",
+      "website": "https://www.ajl.org",
+      "location": "Cambridge, MA, USA",
+      "country": "USA",
+      "lat": 42.3736,
+      "lon": -71.1097,
+      "locationPrecision": "city",
+      "geographicCoverage": "North America",
+      "roles": [
+        "Advocacy",
+        "Auditor",
+        "Civil Society"
+      ],
+      "evaluationTypes": [
+        "Participatory evaluation",
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Bias",
+        "Fairness",
+        "Accountability",
+        "Accessibility"
+      ],
+      "evaluationStages": [
+        "Post-deployment Audit",
+        "Incident Investigation"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "General Public",
+        "Regulators",
+        "NGOs"
+      ],
+      "fundingSources": [
+        "Philanthropy"
+      ],
+      "fundersOrCustomers": "Not published. Was previously a fiscally sponsored project of the New Venture Fund. Donations are processed through ActBlue.",
+      "mainGaps": "Harms reporting relies on public submissions, so coverage is uneven across systems and populations"
+    },
+    {
+      "name": "Partnership on AI",
+      "organisationType": "Non-profit",
+      "website": "https://partnershiponai.org",
+      "location": "San Francisco, CA, USA",
+      "country": "USA",
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Policy Organisation",
+        "Community Building",
+        "Advisory"
+      ],
+      "evaluationTypes": [
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Transparency",
+        "Accountability",
+        "Human Oversight"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Deployment Evaluation"
+      ],
+      "frameworks": [
+        "Internal Frameworks",
+        "OECD Ai Principles"
+      ],
+      "beneficiaries": [
+        "Frontier AI Companies",
+        "NGOs",
+        "Government"
+      ],
+      "fundingSources": [
+        "Membership Model",
+        "Philanthropy"
+      ],
+      "fundersOrCustomers": "Member organisations include AI developers, civil society and academic institutions",
+      "mainGaps": "Membership includes the companies being evaluated, which raises independence questions"
+    },
+    {
+      "name": "Distributed AI Research Institute (DAIR)",
+      "organisationType": "Non-profit",
+      "website": "https://www.dair-institute.org",
+      "location": "Distributed, registered in the USA",
+      "country": "USA",
+      "lat": 39.8283,
+      "lon": -98.5795,
+      "locationPrecision": "country",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Researcher",
+        "Advocacy",
+        "Civil Society"
+      ],
+      "evaluationTypes": [
+        "Human evaluation",
+        "Participatory evaluation"
+      ],
+      "focusAreas": [
+        "Bias",
+        "Accountability",
+        "Environmental Impact",
+        "Cultural Context"
+      ],
+      "evaluationStages": [
+        "Post-deployment Audit",
+        "Deployment Evaluation"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "General Public",
+        "Academia",
+        "NGOs"
+      ],
+      "fundingSources": [
+        "Philanthropy"
+      ],
+      "fundersOrCustomers": "Launched December 2021 with USD 3.7m from four foundations: Ford Foundation, MacArthur Foundation, Kapor Center, and Open Society Foundations. VERIFY funding since launch",
+      "mainGaps": "Deliberately works outside the frontier safety framing, so its work is often excluded from evaluation ecosystem accounts"
+    },
+    {
+      "name": "OWASP GenAI Security Project",
+      "organisationType": "Non-profit",
+      "website": "https://genai.owasp.org",
+      "location": "Global, remote (OWASP Foundation, USA)",
+      "country": "USA",
+      "lat": 39.8283,
+      "lon": -98.5795,
+      "locationPrecision": "country",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Standards Developer",
+        "Tool Developer",
+        "Community Building"
+      ],
+      "evaluationTypes": [
+        "Red teaming",
+        "Automated evaluation"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Robustness",
+        "Privacy",
+        "Reliability"
+      ],
+      "evaluationStages": [
+        "Application Testing",
+        "Pre-deployment",
+        "Continuous"
+      ],
+      "frameworks": [
+        "Internal Frameworks",
+        "NIST AI RMF"
+      ],
+      "beneficiaries": [
+        "Developers",
+        "SMEs",
+        "Internal Organisations"
+      ],
+      "fundingSources": [
+        "Open Source Sponsorship",
+        "Membership Model"
+      ],
+      "fundersOrCustomers": "Corporate sponsors of the OWASP Foundation",
+      "mainGaps": "Volunteer-led, so update cadence depends on contributor availability"
+    },
+    {
+      "name": "Stanford Center for Research on Foundation Models (CRFM), Stanford HAI",
+      "organisationType": "University",
+      "website": "https://crfm.stanford.edu",
+      "location": "Stanford, CA, USA",
+      "country": "USA",
+      "lat": 37.4275,
+      "lon": -122.1697,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Researcher",
+        "Tool Developer",
+        "Evaluator"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Bias",
+        "Robustness",
+        "Transparency",
+        "Toxicity",
+        "Factuality"
+      ],
+      "evaluationStages": [
+        "Model Validation",
+        "Pre-deployment",
+        "Dataset Evaluation"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Academia",
+        "Developers",
+        "Frontier AI Companies"
+      ],
+      "fundingSources": [
+        "Research Grants",
+        "Philanthropy"
+      ],
+      "fundersOrCustomers": "Stanford University and HAI funding. HELM leaderboards are used across industry and academia",
+      "mainGaps": "Leaderboard-style measurement is increasingly disconnected from deployment context, and public benchmarks suffer from evaluation awareness in frontier models"
+    },
+    {
+      "name": "Stanford RegLab",
+      "organisationType": "University",
+      "website": "https://reglab.stanford.edu",
+      "location": "Stanford, CA, USA",
+      "country": "USA",
+      "lat": 37.4275,
+      "lon": -122.1697,
+      "locationPrecision": "city",
+      "geographicCoverage": "National",
+      "roles": [
+        "Researcher",
+        "Evaluator",
+        "Advisory"
+      ],
+      "evaluationTypes": [
+        "Human evaluation",
+        "Automated evaluation"
+      ],
+      "focusAreas": [
+        "Accountability",
+        "Fairness",
+        "Reliability",
+        "Transparency"
+      ],
+      "evaluationStages": [
+        "Deployment Evaluation",
+        "Post-deployment Audit",
+        "Application Testing"
+      ],
+      "frameworks": [
+        "NIST AI RMF",
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Government",
+        "Regulators"
+      ],
+      "fundingSources": [
+        "Research Grants",
+        "Philanthropy"
+      ],
+      "fundersOrCustomers": "Partnerships with US federal and state agencies",
+      "mainGaps": "Public sector focus means little coverage of commercial deployments"
+    },
+    {
+      "name": "Princeton Center for Information Technology Policy, including the Holistic Agent Leaderboard",
+      "organisationType": "University",
+      "website": "https://citp.princeton.edu",
+      "location": "Princeton, NJ, USA",
+      "country": "USA",
+      "lat": 40.3573,
+      "lon": -74.6672,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Researcher",
+        "Evaluator",
+        "Tool Developer"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation"
+      ],
+      "focusAreas": [
+        "Reliability",
+        "Safety",
+        "Accountability",
+        "Robustness"
+      ],
+      "evaluationStages": [
+        "Model Validation",
+        "Application Testing"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Academia",
+        "Developers",
+        "General Public"
+      ],
+      "fundingSources": [
+        "Research Grants"
+      ],
+      "fundersOrCustomers": "Member of the AI Evaluator Forum through the Holistic Agent Leaderboard",
+      "mainGaps": "Agent evaluation is immature and cost-sensitive, and leaderboard results are frequently over-read"
+    },
+    {
+      "name": "UC Berkeley Center for Long-Term Cybersecurity, AI Security Initiative",
+      "organisationType": "University",
+      "website": "https://cltc.berkeley.edu",
+      "location": "Berkeley, CA, USA",
+      "country": "USA",
+      "lat": 37.8715,
+      "lon": -122.273,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Researcher",
+        "Policy Organisation",
+        "Advisory"
+      ],
+      "evaluationTypes": [
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Accountability",
+        "Trustworthiness",
+        "Human Oversight"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Deployment Evaluation"
+      ],
+      "frameworks": [
+        "NIST AI RMF",
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Government",
+        "Regulators",
+        "Frontier AI Companies"
+      ],
+      "fundingSources": [
+        "Research Grants",
+        "Philanthropy"
+      ],
+      "fundersOrCustomers": "Publishes a full funder list. Includes Hewlett Foundation, MacArthur Foundation, Omidyar Network, Mozilla, Coefficient Giving (listed as Open Philanthropy Project), Future of Life Institute, Craig Newmark Philanthropies, Charles Koch Foundation, National Science Foundation, and the California Department of Technology. Also takes corporate gifts from Cisco, Google.org, Intel, Meta, Microsoft, Huawei, Qualcomm and others, which is a notable independence consideration for a map of evaluators. Source: cltc.berkeley.edu/our-funders",
+      "mainGaps": "Framework and taxonomy work rather than hands-on system testing"
+    },
+    {
+      "name": "UC Berkeley Center for Human-Compatible AI (CHAI)",
+      "organisationType": "University",
+      "website": "https://humancompatible.ai",
+      "location": "Berkeley, CA, USA",
+      "country": "USA",
+      "lat": 37.8715,
+      "lon": -122.273,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Researcher"
+      ],
+      "evaluationTypes": [
+        "Simulation based testing",
+        "Automated evaluation"
+      ],
+      "focusAreas": [
+        "Alignment",
+        "Human Oversight",
+        "Safety"
+      ],
+      "evaluationStages": [
+        "Model Validation",
+        "Pre-deployment"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Academia",
+        "Developers"
+      ],
+      "fundingSources": [
+        "Research Grants",
+        "Philanthropy"
+      ],
+      "fundersOrCustomers": "Lists four sponsors: Coefficient Giving (listed as Open Philanthropy), Future of Life Institute, Leverhulme Trust, and CITRIS. Source: humancompatible.ai/about",
+      "mainGaps": "Theoretical alignment work is several steps removed from applied evaluation practice"
+    },
+    {
+      "name": "MIT CSAIL",
+      "organisationType": "University",
+      "website": "https://www.csail.mit.edu",
+      "location": "Cambridge, MA, USA",
+      "country": "USA",
+      "lat": 42.3736,
+      "lon": -71.1097,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Researcher",
+        "Tool Developer"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Explainability",
+        "Robustness",
+        "Reliability"
+      ],
+      "evaluationStages": [
+        "Model Validation",
+        "Pre-deployment"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Academia",
+        "Developers"
+      ],
+      "fundingSources": [
+        "Research Grants"
+      ],
+      "fundersOrCustomers": "No single evaluation-specific funder. Core support is federal research funding (NSF, DARPA) plus corporate membership through CSAIL Alliances. Recommend mapping a specific lab or group instead of CSAIL as a whole, so the funder field means something",
+      "mainGaps": "Evaluation work is distributed across many individual labs rather than a single identifiable programme, which makes it hard to map as one entity"
+    },
+    {
+      "name": "Carnegie Mellon University, Human-Computer Interaction Institute and AI Safety Initiative",
+      "organisationType": "University",
+      "website": "https://www.cmu.edu",
+      "location": "Pittsburgh, PA, USA",
+      "country": "USA",
+      "lat": 40.4406,
+      "lon": -79.9959,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Researcher",
+        "Evaluator"
+      ],
+      "evaluationTypes": [
+        "Participatory evaluation",
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Bias",
+        "Fairness",
+        "Accountability",
+        "Human Oversight"
+      ],
+      "evaluationStages": [
+        "Deployment Evaluation",
+        "Post-deployment Audit",
+        "Application Testing"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Academia",
+        "General Public",
+        "Developers"
+      ],
+      "fundingSources": [
+        "Research Grants"
+      ],
+      "fundersOrCustomers": "No single evaluation-specific funder. User-engaged algorithm auditing work is principally National Science Foundation funded, with additional support via CMU's Block Center for Technology and Society. VERIFY per project",
+      "mainGaps": "User-engaged auditing methods are not yet standardised or widely adopted by industry"
+    },
+    {
+      "name": "University of Oxford, Oxford Martin AI Governance Initiative",
+      "organisationType": "University",
+      "website": "https://www.oxfordmartin.ox.ac.uk",
+      "location": "Oxford, UK",
+      "country": "UK",
+      "lat": 51.752,
+      "lon": -1.2577,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Researcher",
+        "Policy Organisation",
+        "Advisory"
+      ],
+      "evaluationTypes": [
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Accountability",
+        "Safety",
+        "Transparency"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Post-deployment Audit"
+      ],
+      "frameworks": [
+        "Frontier AI Safety Commitments",
+        "EU AI Act"
+      ],
+      "beneficiaries": [
+        "Regulators",
+        "Government",
+        "Frontier AI Companies"
+      ],
+      "fundingSources": [
+        "Research Grants",
+        "Philanthropy"
+      ],
+      "fundersOrCustomers": "Hosted by the Oxford Martin School, which was established by a founding donation from Dr James Martin. The initiative does not publish its own funders. Doctoral posts are co-funded with the EPSRC CDT in Autonomous Intelligent Machines and Systems. VERIFY programme-level funders",
+      "mainGaps": "Governance research rather than evaluation delivery"
+    },
+    {
+      "name": "University of Cambridge, Leverhulme Centre for the Future of Intelligence and CSER",
+      "organisationType": "University",
+      "website": "https://www.lcfi.ac.uk",
+      "location": "Cambridge, UK",
+      "country": "UK",
+      "lat": 52.2053,
+      "lon": 0.1218,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Researcher",
+        "Policy Organisation"
+      ],
+      "evaluationTypes": [
+        "Human evaluation",
+        "Participatory evaluation"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Accountability",
+        "Human Oversight",
+        "Cultural Context"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Deployment Evaluation"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Academia",
+        "Regulators",
+        "NGOs"
+      ],
+      "fundingSources": [
+        "Research Grants",
+        "Philanthropy"
+      ],
+      "fundersOrCustomers": "Leverhulme Trust",
+      "mainGaps": "Interdisciplinary framing is broad, so evaluation-specific output can be hard to isolate"
+    },
+    {
+      "name": "Mila, Quebec AI Institute",
+      "organisationType": "Research Institute",
+      "website": "https://mila.quebec",
+      "location": "Montreal, QC, Canada",
+      "country": "Canada",
+      "lat": 45.5019,
+      "lon": -73.5674,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Researcher",
+        "Evaluator",
+        "Advisory"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Fairness",
+        "Alignment",
+        "Trustworthiness"
+      ],
+      "evaluationStages": [
+        "Model Validation",
+        "Pre-deployment"
+      ],
+      "frameworks": [
+        "Internal Frameworks",
+        "AISI methodologies"
+      ],
+      "beneficiaries": [
+        "Government",
+        "Academia",
+        "Developers"
+      ],
+      "fundingSources": [
+        "Government Grants",
+        "Research Grants"
+      ],
+      "fundersOrCustomers": "Quebec government funding, including a reported CAD 36m for 2025 to 2026, plus federal Canadian funding, corporate sponsorship and foundations. Collaborates with the Canadian AI Safety Institute",
+      "mainGaps": "Safety and evaluation work is a small share of a very large deep learning research institute"
+    },
+    {
+      "name": "Vector Institute",
+      "organisationType": "Research Institute",
+      "website": "https://vectorinstitute.ai",
+      "location": "Toronto, ON, Canada",
+      "country": "Canada",
+      "lat": 43.6532,
+      "lon": -79.3832,
+      "locationPrecision": "city",
+      "geographicCoverage": "National",
+      "roles": [
+        "Researcher",
+        "Evaluator",
+        "Training"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Reliability",
+        "Trustworthiness",
+        "Privacy"
+      ],
+      "evaluationStages": [
+        "Model Validation",
+        "Application Testing"
+      ],
+      "frameworks": [
+        "Internal Frameworks",
+        "NIST AI RMF"
+      ],
+      "beneficiaries": [
+        "Government",
+        "SMEs",
+        "Academia",
+        "Financial Institutions"
+      ],
+      "fundingSources": [
+        "Government Grants",
+        "Membership Model"
+      ],
+      "fundersOrCustomers": "Ontario and federal government funding, plus industry sponsors",
+      "mainGaps": "Industry sponsorship model creates the same independence question as membership bodies"
+    },
+    {
+      "name": "Schwartz Reisman Institute for Technology and Society, University of Toronto",
+      "organisationType": "University",
+      "website": "https://srinstitute.utoronto.ca",
+      "location": "Toronto, ON, Canada",
+      "country": "Canada",
+      "lat": 43.6532,
+      "lon": -79.3832,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Researcher",
+        "Policy Organisation"
+      ],
+      "evaluationTypes": [
+        "Human evaluation",
+        "Participatory evaluation"
+      ],
+      "focusAreas": [
+        "Accountability",
+        "Alignment",
+        "Human Oversight",
+        "Transparency"
+      ],
+      "evaluationStages": [
+        "Deployment Evaluation",
+        "Pre-deployment"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Regulators",
+        "Academia",
+        "Government"
+      ],
+      "fundingSources": [
+        "Research Grants",
+        "Philanthropy"
+      ],
+      "fundersOrCustomers": "Endowed by a CAD 100m gift to the University of Toronto from Gerald Schwartz and Heather Reisman, announced March 2019, the largest donation in the university's history. Source: utoronto.ca news release",
+      "mainGaps": "Governance oriented, limited hands-on technical evaluation"
+    },
+    {
+      "name": "The Alan Turing Institute",
+      "organisationType": "Research Institute",
+      "website": "https://www.turing.ac.uk",
+      "location": "London, UK",
+      "country": "UK",
+      "lat": 51.5072,
+      "lon": -0.1276,
+      "locationPrecision": "city",
+      "geographicCoverage": "National",
+      "roles": [
+        "Researcher",
+        "Evaluator",
+        "Advisory"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Human evaluation",
+        "Red teaming"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Robustness",
+        "Accountability",
+        "Trustworthiness"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Model Validation",
+        "Deployment Evaluation"
+      ],
+      "frameworks": [
+        "AISI methodologies",
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Government",
+        "Regulators",
+        "Academia"
+      ],
+      "fundingSources": [
+        "Government Grants",
+        "Research Grants"
+      ],
+      "fundersOrCustomers": "UK government and research council funding. Works alongside the UK AI Security Institute",
+      "mainGaps": "National remit means priorities follow UK government agendas"
+    },
+    {
+      "name": "Universitat Politecnica de Valencia, VRAIN (Jose Hernandez-Orallo)",
+      "organisationType": "University",
+      "website": "https://vrain.upv.es",
+      "location": "Valencia, Spain",
+      "country": "Spain",
+      "lat": 39.4699,
+      "lon": -0.3763,
+      "locationPrecision": "city",
+      "geographicCoverage": "Europe",
+      "roles": [
+        "Researcher"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation"
+      ],
+      "focusAreas": [
+        "Reliability",
+        "Robustness",
+        "Explainability"
+      ],
+      "evaluationStages": [
+        "Model Validation",
+        "Dataset Evaluation"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Academia",
+        "Developers"
+      ],
+      "fundingSources": [
+        "Research Grants",
+        "Government Grants"
+      ],
+      "fundersOrCustomers": "European and Spanish research funding",
+      "mainGaps": "Methodological work is under-cited outside academia despite being foundational"
+    },
+    {
+      "name": "University of Illinois Urbana-Champaign (Daniel Kang group)",
+      "organisationType": "University",
+      "website": "https://illinois.edu",
+      "location": "Urbana, IL, USA",
+      "country": "USA",
+      "lat": 40.1106,
+      "lon": -88.2073,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Researcher",
+        "Evaluator"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Red teaming",
+        "Simulation based testing"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Robustness",
+        "Reliability"
+      ],
+      "evaluationStages": [
+        "Application Testing",
+        "Model Validation"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Developers",
+        "Academia"
+      ],
+      "fundingSources": [
+        "Research Grants"
+      ],
+      "fundersOrCustomers": "No single evaluation-specific funder. Typically National Science Foundation and university support, with some AI safety philanthropic grants for agent security work. VERIFY per project. Consider whether a single faculty group belongs on the map as an entity",
+      "mainGaps": "Individual-lab dependency, so continuity relies on a small number of researchers"
+    },
+    {
+      "name": "KAIST",
+      "organisationType": "University",
+      "website": "https://www.kaist.ac.kr",
+      "location": "Daejeon, South Korea",
+      "country": "South Korea",
+      "lat": 36.3504,
+      "lon": 127.3845,
+      "locationPrecision": "city",
+      "geographicCoverage": "Asia-pacific",
+      "roles": [
+        "Researcher",
+        "Advisory"
+      ],
+      "evaluationTypes": [
+        "Red teaming",
+        "Automated evaluation"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Robustness",
+        "Alignment"
+      ],
+      "evaluationStages": [
+        "Model Validation",
+        "Pre-deployment"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Government",
+        "Academia",
+        "Developers"
+      ],
+      "fundingSources": [
+        "Government Grants",
+        "Research Grants"
+      ],
+      "fundersOrCustomers": "Korean government research funding. Advises on national AI safety",
+      "mainGaps": "Regional evaluation capacity outside North America and Europe is thin and under-documented"
+    },
+    {
+      "name": "Johns Hopkins University (AI alignment and governance, Gillian Hadfield and Ben Buchanan)",
+      "organisationType": "University",
+      "website": "https://www.jhu.edu",
+      "location": "Baltimore, MD, USA",
+      "country": "USA",
+      "lat": 39.2904,
+      "lon": -76.6122,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Researcher",
+        "Policy Organisation",
+        "Advisory"
+      ],
+      "evaluationTypes": [
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Alignment",
+        "Accountability",
+        "Human Oversight",
+        "Transparency"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Deployment Evaluation"
+      ],
+      "frameworks": [
+        "Internal Frameworks",
+        "NIST AI RMF"
+      ],
+      "beneficiaries": [
+        "Government",
+        "Regulators",
+        "Academia"
+      ],
+      "fundingSources": [
+        "Research Grants",
+        "Philanthropy"
+      ],
+      "fundersOrCustomers": "Gillian Hadfield holds a Bloomberg Distinguished Professorship, a programme funded by Bloomberg Philanthropies, based jointly in the School of Government and Policy and the Department of Computer Science, Whiting School of Engineering. Source: hub.jhu.edu, June 2025",
+      "mainGaps": "Normative and institutional design work rather than technical evaluation"
+    },
+    {
+      "name": "Braintrust",
+      "organisationType": "Company",
+      "website": "https://www.braintrust.dev/product/evaluate",
+      "location": "USA",
+      "country": "USA",
+      "lat": 39.8283,
+      "lon": -98.5795,
+      "locationPrecision": "country",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Tool Developer"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Reliability",
+        "Hallucinations",
+        "Factuality"
+      ],
+      "evaluationStages": [
+        "Continuous",
+        "Pre-deployment",
+        "Application Testing",
+        "Monitoring"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Commercial Revenue"
+      ],
+      "fundersOrCustomers": "Notion, Dropbox and Box",
+      "mainGaps": "Results depend on the quality of the test datasets and scoring rules each team creates."
+    },
+    {
+      "name": "Scale AI",
+      "organisationType": "Company",
+      "website": "https://scale.com/evaluation/enterprise",
+      "location": "San Francisco, USA",
+      "country": "USA",
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Evaluator",
+        "Tool Developer"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Human evaluation",
+        "Red teaming"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Bias",
+        "Hallucinations",
+        "Reliability"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Model Validation",
+        "Application Testing",
+        "Continuous",
+        "Monitoring"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Frontier AI Companies"
+      ],
+      "fundingSources": [
+        "Commercial Revenue"
+      ],
+      "fundersOrCustomers": "Investor and commercial partner: Meta.",
+      "mainGaps": "Dependent on Expert Revierrws"
+    },
+    {
+      "name": "Arize AI (acquired by Dynatrace)",
+      "organisationType": "Company",
+      "website": "https://arize.com/",
+      "location": "USA",
+      "country": "USA",
+      "lat": 39.8283,
+      "lon": -98.5795,
+      "locationPrecision": "country",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Tool Developer"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Hallucinations",
+        "Factuality",
+        "Reliability",
+        "Toxicity"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Application Testing",
+        "Continuous",
+        "Monitoring"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Commercial Revenue"
+      ],
+      "fundersOrCustomers": "Customers include Booking.com and LG U+.",
+      "mainGaps": "Automated judges need to be checked against human ratings and representative examples."
+    },
+    {
+      "name": "LangChain — LangSmith",
+      "organisationType": "Company",
+      "website": "https://www.langchain.com/langsmith/evaluation",
+      "location": "San Francisco, USA",
+      "country": "USA",
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Tool Developer"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Reliability",
+        "Hallucinations",
+        "Factuality"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Application Testing",
+        "Continuous",
+        "Monitoring"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Commercial Revenue"
+      ],
+      "fundersOrCustomers": "Featured users include Cisco, ServiceNow and Expedia.",
+      "mainGaps": "Teams still need to define good answers, build test cases and check automated scoring."
+    },
+    {
+      "name": "Weights & Biases — Weave (CoreWeave)",
+      "organisationType": "Company",
+      "website": "https://wandb.ai/site/evaluations/",
+      "location": "USA",
+      "country": "USA",
+      "lat": 39.8283,
+      "lon": -98.5795,
+      "locationPrecision": "country",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Tool Developer"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Reliability",
+        "Hallucinations",
+        "Toxicity",
+        "Bias",
+        "Privacy",
+        "Safety"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Application Testing",
+        "Continuous",
+        "Monitoring"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Commercial Revenue"
+      ],
+      "fundersOrCustomers": "Weave user: Woven by Toyota.",
+      "mainGaps": "Built-in safety scores still need validation against expert judgments for the intended use case."
+    },
+    {
+      "name": "Galileo",
+      "organisationType": "Company",
+      "website": "https://galileo.ai/",
+      "location": "USA",
+      "country": "USA",
+      "lat": 39.8283,
+      "lon": -98.5795,
+      "locationPrecision": "country",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Tool Developer"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Hallucinations",
+        "Reliability",
+        "Safety",
+        "Privacy",
+        "Toxicity",
+        "Bias"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Application Testing",
+        "Continuous",
+        "Monitoring"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Commercial Revenue"
+      ],
+      "fundersOrCustomers": "Public customer testimonials include Satisfi Labs and Clearwater Analytics.",
+      "mainGaps": "Automated scores need checks against expert judgments for each use case."
+    },
+    {
+      "name": "Giskard",
+      "organisationType": "Company",
+      "website": "https://www.giskard.ai/",
+      "location": "Paris, France",
+      "country": "France",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Tool Developer",
+        "Consultancy"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Human evaluation",
+        "Red teaming"
+      ],
+      "focusAreas": [
+        "Hallucinations",
+        "Factuality",
+        "Robustness",
+        "Safety",
+        "Bias",
+        "Privacy",
+        "Toxicity"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Application Testing",
+        "Continuous",
+        "Monitoring"
+      ],
+      "frameworks": [
+        "Internal Frameworks",
+        "EU AI Act"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Commercial Revenue"
+      ],
+      "fundersOrCustomers": "Customers include AXA, BNP Paribas and Michelin; funders include Elaia and Bpifrance.",
+      "mainGaps": "The documented Hub evaluation offering focuses on text-to-text conversational agents; other modalities need separate testing."
+    },
+    {
+      "name": "Patronus AI",
+      "organisationType": "Company",
+      "website": "https://www.patronus.ai/",
+      "location": "New York, USA",
+      "country": "USA",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Tool Developer",
+        "Researcher"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation"
+      ],
+      "focusAreas": [
+        "Hallucinations",
+        "Factuality",
+        "Privacy",
+        "Toxicity",
+        "Reliability"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Application Testing",
+        "Continuous",
+        "Monitoring"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Venture Capital"
+      ],
+      "fundersOrCustomers": "Investors include Notable Capital, Lightspeed Venture Partners and Datadog.",
+      "mainGaps": "AI-based judges need human checks for specialist questions and ambiguous answers."
+    },
+    {
+      "name": "Fiddler AI",
+      "organisationType": "Company",
+      "website": "https://www.fiddler.ai/",
+      "location": "Palo Alto, USA",
+      "country": "USA",
+      "lat": 37.4419,
+      "lon": -122.143,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Tool Developer"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation"
+      ],
+      "focusAreas": [
+        "Reliability",
+        "Privacy",
+        "Toxicity",
+        "Safety",
+        "Transparency",
+        "Bias",
+        "Fairness",
+        "Explainability"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Model Validation",
+        "Application Testing",
+        "Continuous",
+        "Monitoring"
+      ],
+      "frameworks": [
+        "Internal Frameworks",
+        "NIST AI RMF",
+        "ISO/IEC 42001"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Commercial Revenue"
+      ],
+      "fundersOrCustomers": "Customers include Nielsen, Integral Ad Science and LendingPoint.",
+      "mainGaps": "Rare failures still need targeted tests beyond routine production monitoring."
+    },
+    {
+      "name": "Holistic AI",
+      "organisationType": "Company",
+      "website": "https://www.holisticai.com/ai-governance-platform",
+      "location": "London, UK",
+      "country": "UK",
+      "lat": 51.5072,
+      "lon": -0.1276,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Auditor",
+        "Evaluator",
+        "Tool Developer",
+        "Assurance Provider"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Bias",
+        "Fairness",
+        "Privacy",
+        "Robustness",
+        "Explainability",
+        "Trustworthiness"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Model Validation",
+        "Application Testing",
+        "Continuous",
+        "Monitoring",
+        "Post-deployment Audit"
+      ],
+      "frameworks": [
+        "EU AI Act",
+        "NIST AI RMF",
+        "ISO/IEC 42001"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Commercial Revenue"
+      ],
+      "fundersOrCustomers": "Customer: Caseware, whose AiDA assistant underwent a risk-assurance evaluation.",
+      "mainGaps": "Governance assessments still need technical tests tailored to each AI system and use case."
+    },
+    {
+      "name": "Promptfoo (acquired by OpenAI)",
+      "organisationType": "Company",
+      "website": "https://www.promptfoo.dev/",
+      "location": "San Francisco, USA",
+      "country": "USA",
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [],
+      "evaluationTypes": [],
+      "focusAreas": [],
+      "evaluationStages": [],
+      "frameworks": [],
+      "beneficiaries": [],
+      "fundingSources": [],
+      "fundersOrCustomers": "",
+      "mainGaps": ""
+    },
+    {
+      "name": "The Global Partnership on AI (GPAI)",
+      "organisationType": "Multilateral Organisation",
+      "website": "https://www.oecd.org/en/about/programmes/global-partnership-on-artificial-intelligence.html",
+      "location": "La Muette, France",
+      "country": "France",
+      "lat": 46.6034,
+      "lon": 1.8883,
+      "locationPrecision": "country",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Tool Developer",
+        "Standards Developer",
+        "Policy Organisation",
+        "Advocacy",
+        "Community Building",
+        "Researcher"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Bias",
+        "Fairness",
+        "Privacy",
+        "Explainability",
+        "Transparency",
+        "Trustworthiness",
+        "Reliability",
+        "Misinformation"
+      ],
+      "evaluationStages": [
+        "Monitoring"
+      ],
+      "frameworks": [
+        "Hiroshima AI Process (HAIP) Reporting Framework"
+      ],
+      "beneficiaries": [
+        "Academia",
+        "NGOs",
+        "SMEs",
+        "Government",
+        "Frontier AI Companies",
+        "Developers"
+      ],
+      "fundingSources": [
+        "Government Grants",
+        "Membership Model"
+      ],
+      "fundersOrCustomers": "OECD Secretariat and Member Countries of  of GPAI",
+      "mainGaps": ""
+    },
+    {
+      "name": "Oganisation of American States",
+      "organisationType": "Multilateral Organisation",
+      "website": "https://www.oas.org/ext/en/democracy/inter-american-framework-on-data-governance-and-artificial-intelligence-migdia",
+      "location": "Washington DC, USA",
+      "country": "USA",
+      "lat": 38.9072,
+      "lon": -77.0369,
+      "locationPrecision": "city",
+      "geographicCoverage": "North America and South America",
+      "roles": [
+        "Tool Developer",
+        "Community Building",
+        "Policy Organisation",
+        "Advisory"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Fairness",
+        "Privacy",
+        "Trustworthiness"
+      ],
+      "evaluationStages": [
+        "Pre-deployment"
+      ],
+      "frameworks": [
+        "Inter-American Framework for Data and AI Governance ( MIGIDIA)"
+      ],
+      "beneficiaries": [
+        "Government"
+      ],
+      "fundingSources": [
+        "Government Grants"
+      ],
+      "fundersOrCustomers": "Funded by Member States",
+      "mainGaps": ""
+    },
+    {
+      "name": "Centre for Data Ethics and Innovation (CDEI) under Department of Science, Innovation and Technology.",
+      "organisationType": "Government",
+      "website": "",
+      "location": "United Kingdom",
+      "country": "UK",
+      "lat": 55.3781,
+      "lon": -3.436,
+      "locationPrecision": "country",
+      "geographicCoverage": "United Kingdom",
+      "roles": [
+        "Evaluator",
+        "Researcher",
+        "Tool Developer",
+        "Assurance Provider"
+      ],
+      "evaluationTypes": [
+        "Human evaluation",
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Bias",
+        "Fairness",
+        "Privacy",
+        "Transparency",
+        "Reliability"
+      ],
+      "evaluationStages": [
+        "Dataset Evaluation",
+        "Pre-deployment",
+        "Deployment Evaluation",
+        "Monitoring"
+      ],
+      "frameworks": [],
+      "beneficiaries": [
+        "Government",
+        "Regulators",
+        "Academia"
+      ],
+      "fundingSources": [
+        "Government Grants"
+      ],
+      "fundersOrCustomers": "Govt. of UK",
+      "mainGaps": ""
+    },
+    {
+      "name": "ISO/IEC JTC 1/SC 42 — Artificial intelligence",
+      "organisationType": "Standards Body",
+      "website": "https://www.iso.org/committee/6794475.html",
+      "location": "Washington, D.C., United States",
+      "country": "USA",
+      "lat": 38.9072,
+      "lon": -77.0369,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Standards Developer"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Trustworthiness",
+        "Robustness",
+        "Bias",
+        "Fairness",
+        "Reliability",
+        "Explainability",
+        "Transparency",
+        "Accountability",
+        "Safety"
+      ],
+      "evaluationStages": [
+        "Continuous"
+      ],
+      "frameworks": [
+        "ISO/IEC 42001",
+        "ISO/IEC 23894"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Membership Model"
+      ],
+      "fundersOrCustomers": "ANSI is secretariat. Member bodies and participating organizations support technical work. Specific committee funding allocations and paying customers not verified.",
+      "mainGaps": "General standards still need tests tailored to each AI system; certification alone does not prove a model is safe."
+    },
+    {
+      "name": "IEEE Standards Association (IEEE SA)",
+      "organisationType": "Standards Body",
+      "website": "https://standards.ieee.org/initiatives/autonomous-intelligence-systems/standards/",
+      "location": "Piscataway, New Jersey, United States",
+      "country": "USA",
+      "lat": 40.569,
+      "lon": -74.4624,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Standards Developer",
+        "Certification Body",
+        "Training"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Transparency",
+        "Bias",
+        "Fairness",
+        "Privacy",
+        "Accountability",
+        "Trustworthiness",
+        "Environmental Impact"
+      ],
+      "evaluationStages": [
+        "Continuous"
+      ],
+      "frameworks": [
+        "IEEE standards"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Membership Model"
+      ],
+      "fundersOrCustomers": "Individual and organizational membership dues. Specific funders or customers of AI standards work not verified.",
+      "mainGaps": "Ethics-focused standards still need to be paired with technical performance and security tests."
+    },
+    {
+      "name": "International Telecommunication Union — Telecommunication Standardization Sector (ITU-T)",
+      "organisationType": "Standards Body",
+      "website": "https://www.itu.int/en/ITU-T/Pages/default.aspx",
+      "location": "Geneva, Switzerland",
+      "country": "Switzerland",
+      "lat": 46.2044,
+      "lon": 6.1432,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Standards Developer"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Reliability",
+        "Safety",
+        "Bias"
+      ],
+      "evaluationStages": [
+        "Continuous"
+      ],
+      "frameworks": [
+        "ITU-T Recommendations"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Membership Model"
+      ],
+      "fundersOrCustomers": "ITU Member States, Sector Members, Associates and Academia contribute membership funding. AI-evaluation-specific allocations not verified.",
+      "mainGaps": "Guidance is spread across different groups, making it harder to identify the right standards and check which are final."
+    },
+    {
+      "name": "CEN-CENELEC JTC 21 — Artificial Intelligence",
+      "organisationType": "Standards Body",
+      "website": "https://jtc21.eu/",
+      "location": "Copenhagen, Denmark",
+      "country": "Denmark",
+      "lat": 55.6761,
+      "lon": 12.5683,
+      "locationPrecision": "city",
+      "geographicCoverage": "Europe",
+      "roles": [
+        "Standards Developer"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Trustworthiness",
+        "Safety",
+        "Bias",
+        "Robustness",
+        "Transparency",
+        "Human Oversight",
+        "Accountability"
+      ],
+      "evaluationStages": [
+        "Continuous"
+      ],
+      "frameworks": [
+        "EU AI Act"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Membership Model"
+      ],
+      "fundersOrCustomers": "Danish Standards holds the secretariat. Wider CEN-CENELEC funding includes member support and European Commission/EFTA standardization support. JTC 21 allocations not verified.",
+      "mainGaps": "Users need to check which standards are final and what their status means for AI Act compliance."
+    },
+    {
+      "name": "European Telecommunications Standards Institute (ETSI)",
+      "organisationType": "Standards Body",
+      "website": "https://www.etsi.org/technical-groups/mts/mts-ai/",
+      "location": "Sophia Antipolis, France",
+      "country": "France",
+      "lat": 43.612,
+      "lon": 7.047,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Standards Developer"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Robustness",
+        "Reliability",
+        "Trustworthiness",
+        "Safety",
+        "Privacy"
+      ],
+      "evaluationStages": [
+        "Continuous"
+      ],
+      "frameworks": [
+        "ETSI standards"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Membership Model"
+      ],
+      "fundersOrCustomers": "Member organizations pay annual contributions. Specific AI testing or security programme funders/customers not verified.",
+      "mainGaps": "Users still need to design tests and decide what counts as a pass for their own AI system."
+    },
+    {
+      "name": "ISO/IEC JTC 1/SC 7 — Software and systems engineering",
+      "organisationType": "Standards Body",
+      "website": "https://www.iso.org/committee/45086.html",
+      "location": "New Delhi, India",
+      "country": "India",
+      "lat": 28.6139,
+      "lon": 77.209,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Standards Developer"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Reliability",
+        "Robustness",
+        "Trustworthiness"
+      ],
+      "evaluationStages": [
+        "Continuous"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Membership Model"
+      ],
+      "fundersOrCustomers": "Member bodies support technical work. Specific funders or customers not verified.",
+      "mainGaps": "Its AI testing guidance is mostly technical reports, so teams still have to design tests for each system."
+    },
+    {
+      "name": "ISO/IEC JTC 1/SC 27 — Information security, cybersecurity and privacy protection",
+      "organisationType": "Standards Body",
+      "website": "https://www.iso.org/committee/45306.html",
+      "location": "Berlin, Germany",
+      "country": "Germany",
+      "lat": 52.52,
+      "lon": 13.405,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Standards Developer"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Robustness",
+        "Privacy",
+        "Safety",
+        "Trustworthiness"
+      ],
+      "evaluationStages": [
+        "Continuous"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Membership Model"
+      ],
+      "fundersOrCustomers": "Member bodies support technical work. Specific funders or customers not verified.",
+      "mainGaps": "Its AI security standard is not yet published and gives little detail on how to run tests."
+    },
+    {
+      "name": "NIST — National Institute of Standards and Technology (incl. CAISI)",
+      "organisationType": "Standards Body",
+      "website": "https://www.nist.gov/artificial-intelligence",
+      "location": "Gaithersburg, Maryland, United States",
+      "country": "USA",
+      "lat": 39.136,
+      "lon": -77.2019,
+      "locationPrecision": "city",
+      "geographicCoverage": "National",
+      "roles": [
+        "Standards Developer",
+        "Evaluator",
+        "Researcher",
+        "Testing Lab"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies",
+        "Automated evaluation",
+        "Red teaming"
+      ],
+      "focusAreas": [
+        "Trustworthiness",
+        "Safety",
+        "Robustness",
+        "Reliability",
+        "Bias",
+        "Privacy",
+        "Transparency",
+        "Accountability"
+      ],
+      "evaluationStages": [
+        "Continuous",
+        "Pre-deployment"
+      ],
+      "frameworks": [
+        "Internal Frameworks",
+        "NIST AI RMF"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Government Grants"
+      ],
+      "fundersOrCustomers": "Funded by US federal appropriations. CAISI has model-evaluation agreements with Google DeepMind, Microsoft and xAI.",
+      "mainGaps": "Its frameworks are voluntary, and its model testing depends on developers agreeing to share models."
+    },
+    {
+      "name": "BSI — British Standards Institution",
+      "organisationType": "Standards Body",
+      "website": "https://www.bsigroup.com",
+      "location": "London, United Kingdom",
+      "country": "UK",
+      "lat": 51.5072,
+      "lon": -0.1276,
+      "locationPrecision": "city",
+      "geographicCoverage": "National",
+      "roles": [
+        "Standards Developer",
+        "Certification Body",
+        "Training"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Trustworthiness",
+        "Accountability",
+        "Transparency",
+        "Safety"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Model Validation",
+        "Post-deployment Audit"
+      ],
+      "frameworks": [
+        "ISO/IEC 42001"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Commercial Revenue"
+      ],
+      "fundersOrCustomers": "Co-runs the UK AI Standards Hub with the Alan Turing Institute and NPL. Certification customers not verified.",
+      "mainGaps": "BS 30440 covers healthcare only; its ISO/IEC 42001 certification checks management systems, not model behaviour."
+    },
+    {
+      "name": "DIN and DKE — German standards bodies",
+      "organisationType": "Standards Body",
+      "website": "https://www.din.de/en/innovation-and-research/artificial-intelligence",
+      "location": "Berlin, Germany",
+      "country": "Germany",
+      "lat": 52.52,
+      "lon": 13.405,
+      "locationPrecision": "city",
+      "geographicCoverage": "National",
+      "roles": [
+        "Standards Developer"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Trustworthiness",
+        "Reliability",
+        "Robustness",
+        "Safety"
+      ],
+      "evaluationStages": [
+        "Continuous"
+      ],
+      "frameworks": [
+        "ISO/IEC 42001",
+        "EU AI Act"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Membership Model"
+      ],
+      "fundersOrCustomers": "Member companies support the work; the German AI standardization roadmap had federal support. Specific funders or customers not verified.",
+      "mainGaps": "National pre-standards may be overtaken by the EU AI Act's harmonised standards."
+    },
+    {
+      "name": "TC260 — National Information Security Standardization Technical Committee (China)",
+      "organisationType": "Standards Body",
+      "website": "https://www.tc260.org.cn",
+      "location": "Beijing, China",
+      "country": "China",
+      "lat": 39.9042,
+      "lon": 116.4074,
+      "locationPrecision": "city",
+      "geographicCoverage": "National",
+      "roles": [
+        "Standards Developer"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Robustness",
+        "Explainability",
+        "Privacy",
+        "Misinformation",
+        "Copyright/IP"
+      ],
+      "evaluationStages": [
+        "Continuous",
+        "Pre-deployment"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Government Grants"
+      ],
+      "fundersOrCustomers": "Operates under the State Administration for Market Regulation; AI security standards are developed under Cyberspace Administration of China guidance.",
+      "mainGaps": "Standards are tied closely to Chinese regulatory filings and don't map easily onto other countries' rules."
+    },
+    {
+      "name": "TTA — Telecommunications Technology Association (South Korea)",
+      "organisationType": "Standards Body",
+      "website": "https://www.tta.or.kr",
+      "location": "Seongnam, South Korea",
+      "country": "South Korea",
+      "lat": 37.42,
+      "lon": 127.1265,
+      "locationPrecision": "city",
+      "geographicCoverage": "National",
+      "roles": [
+        "Standards Developer",
+        "Certification Body",
+        "Testing Lab"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Trustworthiness",
+        "Reliability",
+        "Safety"
+      ],
+      "evaluationStages": [
+        "Continuous",
+        "Pre-deployment"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Membership Model"
+      ],
+      "fundersOrCustomers": "Certified systems include KT's Mideum K 2.5 Pro LLM and Gyeonggi Province's AI governance system.",
+      "mainGaps": "The certification is voluntary and recognised mainly in South Korea."
+    },
+    {
+      "name": "TEC — Telecommunication Engineering Centre (India)",
+      "organisationType": "Standards Body",
+      "website": "https://www.tec.gov.in",
+      "location": "New Delhi, India",
+      "country": "India",
+      "lat": 28.6139,
+      "lon": 77.209,
+      "locationPrecision": "city",
+      "geographicCoverage": "National",
+      "roles": [
+        "Standards Developer"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Fairness",
+        "Bias"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Post-deployment Audit"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Government Grants"
+      ],
+      "fundersOrCustomers": "A technical body under India's Department of Telecommunications; signed an MoU with IIIT-Delhi on responsible AI.",
+      "mainGaps": "Covers fairness only, and assessment is voluntary."
+    },
+    {
+      "name": "SAE G-34 / EUROCAE WG-114 — AI in aviation",
+      "organisationType": "Standards Body",
+      "website": "https://www.sae.org",
+      "location": "Warrendale, Pennsylvania, United States",
+      "country": "USA",
+      "lat": 40.6284,
+      "lon": -80.0931,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Standards Developer"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Reliability",
+        "Robustness"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Model Validation"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Membership Model"
+      ],
+      "fundersOrCustomers": "Aerospace industry members support the work. Specific funders or customers not verified.",
+      "mainGaps": "Applies only to aviation, so other sectors need their own assurance rules."
+    },
+    {
+      "name": "MLCommons — AILuminate",
+      "organisationType": "Standards Body",
+      "website": "https://mlcommons.org/ailuminate/",
+      "location": "San Francisco, California, United States",
+      "country": "USA",
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Standards Developer",
+        "Evaluator"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Child Safety",
+        "Privacy",
+        "Copyright/IP",
+        "Election Integrity",
+        "Reliability"
+      ],
+      "evaluationStages": [
+        "Pre-deployment"
+      ],
+      "frameworks": [
+        "Internal Frameworks",
+        "Singapore AI Verify"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Membership Model"
+      ],
+      "fundersOrCustomers": "Members include Google, Meta, Microsoft, NVIDIA, Intel and Qualcomm; benchmark co-developed with Singapore's AI Verify Foundation.",
+      "mainGaps": "Tests single-turn conversations in few languages; a good grade doesn't prove a system is safe."
+    },
+    {
+      "name": "Cloud Security Alliance (CSA) — AI Controls Matrix and STAR for AI",
+      "organisationType": "Standards Body",
+      "website": "https://cloudsecurityalliance.org/STAR_AI",
+      "location": "Seattle, Washington, United States",
+      "country": "USA",
+      "lat": 47.6062,
+      "lon": -122.3321,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Standards Developer",
+        "Certification Body"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Privacy",
+        "Accountability",
+        "Transparency",
+        "Trustworthiness"
+      ],
+      "evaluationStages": [
+        "Continuous",
+        "Post-deployment Audit"
+      ],
+      "frameworks": [
+        "Internal Frameworks",
+        "NIST AI RMF",
+        "ISO/IEC 42001"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Membership Model"
+      ],
+      "fundersOrCustomers": "Corporate members and organisations listed on the STAR registry. Specific funders or customers not verified.",
+      "mainGaps": "Checks that controls are in place rather than testing how models behave."
+    },
+    {
+      "name": "OASIS Open — Coalition for Secure AI (CoSAI)",
+      "organisationType": "Standards Body",
+      "website": "https://www.coalitionforsecureai.org",
+      "location": "Woburn, Massachusetts, United States",
+      "country": "USA",
+      "lat": 42.4801,
+      "lon": -71.1523,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Standards Developer"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Robustness",
+        "Accountability"
+      ],
+      "evaluationStages": [
+        "Continuous"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Membership Model"
+      ],
+      "fundersOrCustomers": "Founding premier sponsors: Google, IBM, Intel, Microsoft, NVIDIA and PayPal; other founding sponsors include Amazon, Anthropic, Cisco, Cohere, OpenAI and Wiz. Meta joined in 2026.",
+      "mainGaps": "Outputs are early and focus on frameworks rather than test procedures."
+    },
+    {
+      "name": "Coalition for Health AI (CHAI)",
+      "organisationType": "Standards Body",
+      "website": "https://chai.org",
+      "location": "Framingham, Massachusetts, United States",
+      "country": "USA",
+      "lat": 42.2793,
+      "lon": -71.4162,
+      "locationPrecision": "city",
+      "geographicCoverage": "National",
+      "roles": [
+        "Standards Developer",
+        "Certification Body"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Bias",
+        "Fairness",
+        "Transparency",
+        "Reliability"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Monitoring"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Healthcare Providers"
+      ],
+      "fundingSources": [
+        "Membership Model"
+      ],
+      "fundersOrCustomers": "Members include health systems and technology companies. Specific funders or customers not verified.",
+      "mainGaps": "Health-specific, and its assurance-lab certification is still maturing."
+    },
+    {
+      "name": "SAC/TC 28/SC 42 — China's national AI standardization subcommittee",
+      "organisationType": "Standards Body",
+      "website": "https://www.sac.gov.cn",
+      "location": "Beijing, China",
+      "country": "China",
+      "lat": 39.9042,
+      "lon": 116.4074,
+      "locationPrecision": "city",
+      "geographicCoverage": "National",
+      "roles": [
+        "Standards Developer"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Reliability",
+        "Robustness",
+        "Trustworthiness",
+        "Alignment"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Model Validation"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Government Grants"
+      ],
+      "fundersOrCustomers": "Secretariat held by the China Electronics Standardization Institute (CESI). About 77 organisations drafted GB/T 45288.2, including CAS, Huawei Cloud, Alibaba Cloud, Baidu, Tencent, SenseTime, Zhipu AI and iFlytek.",
+      "mainGaps": "Standards are published in Chinese; English versions come mainly from third-party translators."
+    },
+    {
+      "name": "BIS — Bureau of Indian Standards",
+      "organisationType": "Standards Body",
+      "website": "https://www.bis.gov.in",
+      "location": "New Delhi, India",
+      "country": "India",
+      "lat": 28.6139,
+      "lon": 77.209,
+      "locationPrecision": "city",
+      "geographicCoverage": "National",
+      "roles": [
+        "Standards Developer"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Reliability",
+        "Trustworthiness",
+        "Privacy",
+        "Environmental Impact"
+      ],
+      "evaluationStages": [
+        "Continuous"
+      ],
+      "frameworks": [],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Government Grants"
+      ],
+      "fundersOrCustomers": "India's statutory national standards body. Specific funders or customers not verified.",
+      "mainGaps": "No published Indian AI testing standard found; reliability measures are only proposed so far."
+    },
+    {
+      "name": "Kenya Bureau of Standards (KEBS)",
+      "organisationType": "Standards Body",
+      "website": "https://www.kebs.org",
+      "location": "Nairobi, Kenya",
+      "country": "Kenya",
+      "lat": -1.2921,
+      "lon": 36.8219,
+      "locationPrecision": "city",
+      "geographicCoverage": "National",
+      "roles": [
+        "Standards Developer"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Reliability",
+        "Robustness",
+        "Bias",
+        "Safety",
+        "Trustworthiness"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Monitoring"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Government Grants"
+      ],
+      "fundersOrCustomers": "Kenyan government agency; the draft code was notified to the WTO as G/TBT/N/KEN/1604.",
+      "mainGaps": "A voluntary code of practice rather than a detailed test method; final status as KS 3007:2025 not confirmed."
+    },
+    {
+      "name": "AI Verify Foundation (Singapore)",
+      "organisationType": "Standards Body",
+      "website": "https://aiverifyfoundation.sg",
+      "location": "Singapore, Singapore",
+      "country": "Singapore",
+      "lat": 1.3521,
+      "lon": 103.8198,
+      "locationPrecision": "city",
+      "geographicCoverage": "Global",
+      "roles": [
+        "Standards Developer",
+        "Tool Developer"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Red teaming",
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Robustness",
+        "Fairness",
+        "Transparency",
+        "Explainability",
+        "Hallucinations",
+        "Toxicity"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Application Testing"
+      ],
+      "frameworks": [
+        "Singapore AI Verify"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Membership Model"
+      ],
+      "fundersOrCustomers": "A not-for-profit, wholly owned subsidiary of Singapore's IMDA. Premier members at its June 2023 launch: Aicadium, Google, IBM, IMDA, Microsoft, Red Hat and Salesforce, plus 50+ general members. The split between IMDA funding and member fees is not published.",
+      "mainGaps": "Testing is voluntary and largely run by the developer itself; there is no binding pass mark."
+    },
+    {
+      "name": "AIIA — Artificial Intelligence Industry Alliance (China)",
+      "organisationType": "Standards Body",
+      "website": "http://www.aiiaorg.cn",
+      "location": "Beijing, China",
+      "country": "China",
+      "lat": 39.9042,
+      "lon": 116.4074,
+      "locationPrecision": "city",
+      "geographicCoverage": "National",
+      "roles": [
+        "Standards Developer",
+        "Evaluator"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Robustness",
+        "Reliability",
+        "Trustworthiness"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Model Validation"
+      ],
+      "frameworks": [
+        "Internal Frameworks"
+      ],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Membership Model"
+      ],
+      "fundersOrCustomers": "Founded in 2017 under the guidance of MIIT, NDRC, MOST and CAC; its secretariat is CAICT, an MIIT-affiliated institute. 1,439 member organisations as of Feb 2026, including China Mobile.",
+      "mainGaps": "Specifications are voluntary and published in Chinese; CAICT both writes the tests and runs the evaluations."
+    },
+    {
+      "name": "CSA Group (Canada)",
+      "organisationType": "Standards Body",
+      "website": "https://www.csagroup.org",
+      "location": "Toronto, Canada",
+      "country": "Canada",
+      "lat": 43.6532,
+      "lon": -79.3832,
+      "locationPrecision": "city",
+      "geographicCoverage": "National",
+      "roles": [
+        "Standards Developer"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Robustness",
+        "Reliability"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Model Validation"
+      ],
+      "frameworks": [],
+      "beneficiaries": [
+        "Developers"
+      ],
+      "fundingSources": [
+        "Commercial Revenue"
+      ],
+      "fundersOrCustomers": "Not-for-profit standards and certification organisation, accredited as a standards developer by the Standards Council of Canada. Specific customers not verified.",
+      "mainGaps": "Adopts ISO/IEC SC 42 texts rather than writing its own AI test methods; its AI-testing adoptions were still in development in Aug 2026."
+    },
+    {
+      "name": "Singapore AI Safety Institute",
+      "organisationType": "Government",
+      "website": "https://sgaisi.sg/about-us",
+      "location": "Singapore",
+      "country": "Singapore",
+      "lat": 1.3521,
+      "lon": 103.8198,
+      "locationPrecision": "city",
+      "geographicCoverage": "National",
+      "roles": [
+        "Evaluator"
+      ],
+      "evaluationTypes": [
+        "Participatory evaluation",
+        "Red teaming",
+        "Simulation based testing"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Reliability",
+        "Trustworthiness",
+        "Bias",
+        "Fairness"
+      ],
+      "evaluationStages": [
+        "Continuous"
+      ],
+      "frameworks": [
+        "Internal Frameworks",
+        "Singapore AI Verify",
+        "AISI methodologies"
+      ],
+      "beneficiaries": [
+        "Regulators",
+        "Government",
+        "General Public"
+      ],
+      "fundingSources": [
+        "Government Grants"
+      ],
+      "fundersOrCustomers": "",
+      "mainGaps": ""
+    },
+    {
+      "name": "Artificial Intelligence Evaluation Centre (AIEC), Taiwan",
+      "organisationType": "Government",
+      "website": "https://www.aiec.org.tw/en/background",
+      "location": "Taiwan",
+      "country": "Taiwan",
+      "lat": 23.6978,
+      "lon": 120.9605,
+      "locationPrecision": "country",
+      "geographicCoverage": "National",
+      "roles": [
+        "Evaluator",
+        "Tool Developer",
+        "Standards Developer",
+        "Researcher"
+      ],
+      "evaluationTypes": [],
+      "focusAreas": [
+        "Safety",
+        "Explainability",
+        "Fairness",
+        "Accountability",
+        "Transparency",
+        "Privacy",
+        "Accuracy",
+        "Resilience"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Application Testing",
+        "Model Validation"
+      ],
+      "frameworks": [
+        "Internal Frameworks",
+        "NIST AI RMF",
+        "EU AI Act",
+        "Taiwan AIEC",
+        "ISO 24028"
+      ],
+      "beneficiaries": [
+        "Developers",
+        "Frontier AI Companies",
+        "SMEs",
+        "Government",
+        "NGOs",
+        "General Public"
+      ],
+      "fundingSources": [
+        "Government Grants",
+        "Philanthropy"
+      ],
+      "fundersOrCustomers": "",
+      "mainGaps": ""
+    },
+    {
+      "name": "Japan AI Safety Institute (J-AISI)",
+      "organisationType": "Government",
+      "website": "About AISI - Japan AISI",
+      "location": "Japan",
+      "country": "Japan",
+      "lat": 36.2048,
+      "lon": 138.2529,
+      "locationPrecision": "country",
+      "geographicCoverage": "National",
+      "roles": [
+        "Evaluator",
+        "Standards Developer",
+        "Researcher"
+      ],
+      "evaluationTypes": [
+        "Red teaming",
+        "Evaluation standards and methodologies",
+        "Automated evaluation",
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Toxicity",
+        "Misinformation",
+        "Fairness",
+        "Safety",
+        "Privacy",
+        "Explainability",
+        "Robustness"
+      ],
+      "evaluationStages": [
+        "Dataset Evaluation",
+        "Pre-deployment",
+        "Model Validation",
+        "Application Testing"
+      ],
+      "frameworks": [
+        "ISO/IEC 42001",
+        "ISO/IEC 23894",
+        "NIST AI RMF"
+      ],
+      "beneficiaries": [
+        "Audit and Testing Organisations"
+      ],
+      "fundingSources": [
+        "Government Grants"
+      ],
+      "fundersOrCustomers": "",
+      "mainGaps": ""
+    },
+    {
+      "name": "AI Safety Institute Korea",
+      "organisationType": "Government",
+      "website": "AISI AI Safety Institute",
+      "location": "South Korea",
+      "country": "South Korea",
+      "lat": 35.9078,
+      "lon": 127.7669,
+      "locationPrecision": "country",
+      "geographicCoverage": "National",
+      "roles": [
+        "Evaluator",
+        "Researcher",
+        "Tool Developer",
+        "Standards Developer",
+        "Policy Organisation"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Human evaluation",
+        "Red teaming",
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Bias",
+        "Fairness",
+        "Explainability",
+        "Transparency",
+        "Trustworthiness",
+        "Alignment",
+        "Reliability",
+        "Robustness",
+        "Accountability",
+        "Cultural Context",
+        "Environmental Impact"
+      ],
+      "evaluationStages": [
+        "Dataset Evaluation",
+        "Pre-deployment",
+        "Model Validation",
+        "Application Testing",
+        "Deployment Evaluation",
+        "Incident Investigation"
+      ],
+      "frameworks": [
+        "NIST AI RMF",
+        "Korean AI Basic Act",
+        "OECD Ai Principles"
+      ],
+      "beneficiaries": [
+        "Frontier AI Companies",
+        "SMEs",
+        "Government",
+        "Regulators",
+        "Academia",
+        "Developers",
+        "Financial Institutions",
+        "General Public"
+      ],
+      "fundingSources": [
+        "Government Grants"
+      ],
+      "fundersOrCustomers": "Minsitry of science and ICT, Electronics and Telecommunications Research Institutte (ETRI), Anthropic, Open AI, Domestic AI developers and Other Ai Safety Institutes.",
+      "mainGaps": ""
+    },
+    {
+      "name": "Canadian Artifical Intelligence Safety Institute ( CAISI)",
+      "organisationType": "Government",
+      "website": "Canadian Artificial Intelligence Safety Institute",
+      "location": "Canada",
+      "country": "Canada",
+      "lat": 56.1304,
+      "lon": -106.3468,
+      "locationPrecision": "country",
+      "geographicCoverage": "National",
+      "roles": [
+        "Evaluator",
+        "Researcher",
+        "Tool Developer",
+        "Standards Developer",
+        "Policy Organisation"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Human evaluation",
+        "Participatory evaluation",
+        "Red teaming",
+        "Simulation based testing",
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Bias",
+        "Fairness",
+        "Privacy",
+        "Explainability",
+        "Transparency",
+        "Trustworthiness",
+        "Alignment",
+        "Reliability",
+        "Robustness",
+        "Toxicity",
+        "Factuality",
+        "Accountability",
+        "Human Oversight",
+        "Election Integrity",
+        "Misinformation",
+        "Cultural Context"
+      ],
+      "evaluationStages": [
+        "Dataset Evaluation",
+        "Pre-deployment",
+        "Model Validation",
+        "Application Testing",
+        "Deployment Evaluation",
+        "Incident Investigation"
+      ],
+      "frameworks": [
+        "CAISI Internal reserach and evaluation methodologies",
+        "International Network of AI Safety Institutes  methodologies",
+        "Canada's Voluntary Code of Conduct for Advanced Generative AI systems",
+        "Canadian Guidelines for Secure AI System Devlopment"
+      ],
+      "beneficiaries": [
+        "Frontier AI Companies",
+        "SMEs",
+        "Government",
+        "Regulators",
+        "Academia",
+        "Healthcare Providers",
+        "Schools",
+        "Financial Institutions",
+        "Developers",
+        "General Public",
+        "Audit and testing organisations"
+      ],
+      "fundingSources": [
+        "Government Grants"
+      ],
+      "fundersOrCustomers": "",
+      "mainGaps": ""
+    },
+    {
+      "name": "China Academy of Information and Communications Technology (CAICT): AI Evaluation landscape",
+      "organisationType": "Government",
+      "website": "CAICT - English",
+      "location": "China",
+      "country": "China",
+      "lat": 35.8617,
+      "lon": 104.1954,
+      "locationPrecision": "country",
+      "geographicCoverage": "National",
+      "roles": [
+        "Policy Group",
+        "Evaluator",
+        "Researcher",
+        "Tool Developer",
+        "Auditor",
+        "Standards Developer",
+        "Assurance Provider",
+        "Certification Body"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Human evaluation",
+        "Red teaming",
+        "Simulation based testing",
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Bias",
+        "Fairness",
+        "Privacy",
+        "Explainability",
+        "Transparency",
+        "Trustworthiness",
+        "Reliability",
+        "Robustness",
+        "Toxicity",
+        "Accountability",
+        "Misinformation",
+        "Cultural Context",
+        "Deepfakes and synthetic media"
+      ],
+      "evaluationStages": [
+        "Dataset Evaluation",
+        "Pre-deployment",
+        "Model Validation",
+        "Application Testing",
+        "Deployment Evaluation",
+        "Post-deployment Audit"
+      ],
+      "frameworks": [
+        "CAICT Trustworthy-AI framework",
+        "Chinese Trustworthy AI Guidance",
+        "ITU-T Recommendations"
+      ],
+      "beneficiaries": [
+        "Developers",
+        "Frontier AI Companies",
+        "SMEs",
+        "Government",
+        "Regulators",
+        "Academia",
+        "Healthcare Providers",
+        "General Public"
+      ],
+      "fundingSources": [
+        "Government Grants",
+        "Philanthropy"
+      ],
+      "fundersOrCustomers": "",
+      "mainGaps": ""
+    },
+    {
+      "name": "France AI Commission",
+      "organisationType": "Government",
+      "website": "We'll be back soon! | Élysée",
+      "location": "France ( Webisite underconstruction)",
+      "country": "France",
+      "lat": 46.6034,
+      "lon": 1.8883,
+      "locationPrecision": "country",
+      "geographicCoverage": "",
+      "roles": [],
+      "evaluationTypes": [],
+      "focusAreas": [],
+      "evaluationStages": [],
+      "frameworks": [],
+      "beneficiaries": [],
+      "fundingSources": [],
+      "fundersOrCustomers": "",
+      "mainGaps": ""
+    },
+    {
+      "name": "Israel National AI Program (",
+      "organisationType": "Government",
+      "website": "Homepage - English Innovation Site",
+      "location": "Jerusalem, Israel",
+      "country": "Israel",
+      "lat": 31.7683,
+      "lon": 35.2137,
+      "locationPrecision": "city",
+      "geographicCoverage": "National",
+      "roles": [
+        "Evaluator",
+        "Policy Organisation",
+        "Community Building"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Human evaluation",
+        "Simulation based testing"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Reliability",
+        "Accountability",
+        "Healthcare Evaluations"
+      ],
+      "evaluationStages": [
+        "Dataset Evaluation",
+        "Pre-deployment",
+        "Model Validation",
+        "Application Testing",
+        "Deployment Evaluation"
+      ],
+      "frameworks": [
+        "Healthcare Regulatory Sandbox",
+        "IIA's 2026 AI strategy",
+        "Israel National AI Programme",
+        "National AI R&D infrastructure/TELEM"
+      ],
+      "beneficiaries": [
+        "SMEs",
+        "Government",
+        "Regulators",
+        "Academia",
+        "General Public",
+        "Healthcare providers and medical technology companies"
+      ],
+      "fundingSources": [
+        "Government Grants"
+      ],
+      "fundersOrCustomers": "",
+      "mainGaps": ""
+    },
+    {
+      "name": "Netherlands Authority for Digital Infrastructure",
+      "organisationType": "Government",
+      "website": "Home | Rijksinspectie Digitale Infrastructuur (RDI)",
+      "location": "Hague, Netherland",
+      "country": "Netherlands",
+      "lat": 52.0705,
+      "lon": 4.3007,
+      "locationPrecision": "city",
+      "geographicCoverage": "National",
+      "roles": [
+        "Policy Organisation"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Reliability",
+        "Cyber Security"
+      ],
+      "evaluationStages": [
+        "Post-deployment Audit",
+        "Monitoring"
+      ],
+      "frameworks": [
+        "CE marking",
+        "Dutch Cyber Security Act",
+        "Dutch AI Implementation Act",
+        "EU AI Act"
+      ],
+      "beneficiaries": [
+        "Government",
+        "General Public",
+        "Regulators"
+      ],
+      "fundingSources": [
+        "Government Grants"
+      ],
+      "fundersOrCustomers": "Ministry of Economic Affairs. Partners: AP, NCSC, NCTV",
+      "mainGaps": ""
+    },
+    {
+      "name": "EU AI Office",
+      "organisationType": "Government",
+      "website": "https://digital-strategy.ec.europa.eu/en/policies/ai-office",
+      "location": "Brussels, Belgium",
+      "country": "Belgium",
+      "lat": 50.8503,
+      "lon": 4.3517,
+      "locationPrecision": "city",
+      "geographicCoverage": "Europe",
+      "roles": [
+        "Evaluator",
+        "Tool Developer",
+        "Standards Developer",
+        "Policy Organisation"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Evaluation standards and methodologies",
+        "Human evaluation"
+      ],
+      "focusAreas": [
+        "Safety",
+        "Trustworthiness",
+        "Accountability",
+        "Human Rights"
+      ],
+      "evaluationStages": [
+        "Model Validation",
+        "Monitoring",
+        "Incident Investigation"
+      ],
+      "frameworks": [
+        "EU AI Act",
+        "GPAI Code of Practice"
+      ],
+      "beneficiaries": [
+        "Frontier AI Companies",
+        "SMEs",
+        "Government",
+        "NGOs",
+        "Academia",
+        "Developers",
+        "General Public",
+        "Member States"
+      ],
+      "fundingSources": [
+        "Government Grants"
+      ],
+      "fundersOrCustomers": "European Commission, Member States, GPAI providers",
+      "mainGaps": ""
+    },
+    {
+      "name": "BSI- Federal Office for Information Security",
+      "organisationType": "Government",
+      "website": "https://www.bsi.bund.de/EN/Home/home_node.html",
+      "location": "Bonn, Germany",
+      "country": "Germany",
+      "lat": 50.7374,
+      "lon": 7.0982,
+      "locationPrecision": "city",
+      "geographicCoverage": "National",
+      "roles": [
+        "Standards Developer",
+        "Assurance Provider",
+        "Certification Body",
+        "Policy Organisation",
+        "Cybersecurity"
+      ],
+      "evaluationTypes": [
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Trustworthiness",
+        "Accountability",
+        "Robustness",
+        "Reliability",
+        "Fairness"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Post-deployment Audit",
+        "Lifecycle Assessment certification"
+      ],
+      "frameworks": [
+        "EU AI Act",
+        "AIC4",
+        "ISO/IEC 27001( IT-Grundschutz)",
+        "ISAE 3000",
+        "BSI C5",
+        "Cyber Resilience Act"
+      ],
+      "beneficiaries": [
+        "Government",
+        "SMEs",
+        "Developers",
+        "Financial Institutions",
+        "Healthcare Providers",
+        "General Public",
+        "Schools",
+        "KRITIS Operators"
+      ],
+      "fundingSources": [
+        "Government Grants",
+        "Certification Fees"
+      ],
+      "fundersOrCustomers": "",
+      "mainGaps": ""
+    },
+    {
+      "name": "AI Safety Institute Kenya",
+      "organisationType": "Government",
+      "website": "https://www.ict.go.ke/",
+      "location": "Nairobi, Kenya",
+      "country": "Kenya",
+      "lat": -1.2921,
+      "lon": 36.8219,
+      "locationPrecision": "city",
+      "geographicCoverage": "National",
+      "roles": [
+        "Policy Organisation"
+      ],
+      "evaluationTypes": [],
+      "focusAreas": [],
+      "evaluationStages": [
+        "Internal Frameworks"
+      ],
+      "frameworks": [
+        "Data Protection Act 2019",
+        "National AI Policy",
+        "Kenya AI Strategy  2025-30"
+      ],
+      "beneficiaries": [
+        "Government",
+        "Developers",
+        "General Public",
+        "Startups/Firms"
+      ],
+      "fundingSources": [
+        "Government Grants"
+      ],
+      "fundersOrCustomers": "German Federal Ministry for Economic Cooperation and Development (BMZ), EU (via Digital Transformation Center Kenya), GIZ (implementer)",
+      "mainGaps": "No evaluation function, no testing capability or safety institute evidenced, AI policy still a draft, donor dependence, no published methodology, no AI-specific law evidence"
+    },
+    {
+      "name": "National Data Proctection Agency, Brazil ( ANPD )",
+      "organisationType": "Government",
+      "website": "National Data Protection Agency - Initial",
+      "location": "Brazil",
+      "country": "Brazil",
+      "lat": -14.235,
+      "lon": -51.9253,
+      "locationPrecision": "country",
+      "geographicCoverage": "National",
+      "roles": [
+        "Evaluator",
+        "Sandbox Operator",
+        "Policy Organisation",
+        "Data Protection authority",
+        "Regulator",
+        "Testing Lab"
+      ],
+      "evaluationTypes": [
+        "Automated evaluation",
+        "Evaluation standards and methodologies"
+      ],
+      "focusAreas": [
+        "Privacy",
+        "Transparency",
+        "Accountability",
+        "Child Safety",
+        "Explainability",
+        "Data Protection",
+        "Deepfakes"
+      ],
+      "evaluationStages": [
+        "Pre-deployment",
+        "Incident Investigation",
+        "Continuous",
+        "Monitoring"
+      ],
+      "frameworks": [
+        "LGPD",
+        "Sandbox Testing methodology",
+        "ECA",
+        "Digital Marco Civil da Internet"
+      ],
+      "beneficiaries": [
+        "Government",
+        "Developers",
+        "General Public",
+        "Startups/Firms",
+        "SMEs",
+        "Academia",
+        "Financial Institutions"
+      ],
+      "fundingSources": [
+        "Government Grants"
+      ],
+      "fundersOrCustomers": "Federal government. Sandbox participants: 3 companies (medical diagnosis, mobility, financial-sector security), including Insper/Synapse AI. Partner: CIAAM/USP",
+      "mainGaps": "Data protection focus only, sandbox limited to 3 participants, testing does not certify legal compliance, no red teaming, no AI statute yet (PL 2338/2023 pending), pilot ends December 2026"
+    },
+    {
+      "name": "Research Center for Trusted Artificial Intelligence, ISP RAS",
+      "organisationType": "Research Institute",
+      "website": "https://www.ispras.ru/",
+      "location": "Moscow, Russia",
+      "country": "Russia",
+      "lat": 55.7558,
+      "lon": 37.6173,
+      "locationPrecision": "city",
+      "geographicCoverage": "Mainly national (Russia)",
+      "roles": [
+        "Researcher",
+        "Tool Developer"
+      ],
+      "evaluationTypes": [
+        "Technical model testing",
+        "Adversarial robustness testing",
+        "Bias detection",
+        "Explainability analysis",
+        "Backdoor and malicious code detection"
+      ],
+      "focusAreas": [
+        "Security",
+        "Robustness",
+        "Bias",
+        "Explainability",
+        "Data drift and anomalies",
+        "Model and data protection"
+      ],
+      "evaluationStages": [
+        "Development",
+        "Pre-deployment",
+        "Production"
+      ],
+      "frameworks": [
+        "Own methodology for trusted AI development; no published use of NIST AI RMF or ISO/IEC 42001 found"
+      ],
+      "beneficiaries": [
+        "IT and cybersecurity firms",
+        "Government",
+        "Academia",
+        "Defence (some use)"
+      ],
+      "fundingSources": [
+        "Federal Artificial Intelligence project (Ministry of Economic Development)"
+      ],
+      "fundersOrCustomers": "Federal Artificial Intelligence project (Ministry of Economic Development). Partners/users: Kaspersky Lab, EC-Leasing, Interprocom, Technoprom, MIPT, Skoltech, Moscow State University, Innopolis University",
+      "mainGaps": "No statutory safety mandate; no published frontier-model or dangerous-capability evaluations found; not in the international network of AI safety institutes; limited public reporting. Basis: analyst assessment. Sources: https://www.ispras.ru/downloads/ISP_RAS_Catalogue_of_technologies_en.pdf, https://aisi.accelerate-europe.org/. Information as of December 2026 (centre details largely from the 2024 catalogue)."
+    }
+  ]
+}

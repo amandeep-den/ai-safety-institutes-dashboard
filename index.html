@@ -11,9 +11,9 @@
       --ink: #16232b;
       --muted: #5c6c76;
       --line: #dce3e8;
-      --ocean: #042a46;
-      --land: #9d9870;
-      --land-line: #0b2030;
+      --ocean: #e8f1f6;
+      --land: #d8e3dd;
+      --land-line: #c2d1ca;
       --accent: #0f4c5c;
       --accent-soft: #e3eff2;
       --shadow: 0 6px 24px rgba(18, 40, 52, 0.12);
@@ -100,25 +100,13 @@
     main { flex: 1; position: relative; overflow: hidden; background: var(--ocean); }
     #map { width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; }
     #map.dragging { cursor: grabbing; }
-    #map .country { fill: url(#landRelief); stroke: var(--land-line); stroke-width: 0.6; }
-    #map .country:hover { fill: #c4b78c; }
-    .country-label {
-      fill: #f6eed9;
-      font-size: 5.5px;
-      text-anchor: middle;
-      dominant-baseline: central;
-      pointer-events: none;
-      paint-order: stroke;
-      stroke: rgba(4, 32, 52, 0.92);
-      stroke-width: 1.1px;
-      stroke-linejoin: round;
-    }
+    #map .country { fill: var(--land); stroke: var(--land-line); stroke-width: 0.35; }
     .marker { cursor: pointer; transition: opacity 0.15s ease; }
     .marker.faded { opacity: 0.14; cursor: default; pointer-events: none; }
-    .marker .dot { stroke: #fff9e8; stroke-width: 1.5; }
-    .marker .bubble { fill: #f2b84b; stroke: #fff9e8; stroke-width: 1.8; }
+    .marker .dot { stroke: #ffffff; stroke-width: 1.3; }
+    .marker .bubble { fill: var(--accent); stroke: #ffffff; stroke-width: 1.8; }
     .marker .bubble-label {
-      fill: #16232b;
+      fill: #ffffff;
       font-size: 10px;
       font-weight: 700;
       text-anchor: middle;
@@ -272,7 +260,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      color: #e6eef5;
+      color: var(--muted);
       font-size: 14px;
       z-index: 10;
       background: var(--ocean);
@@ -306,33 +294,8 @@
 
     <main id="mapWrap">
       <svg id="map" viewBox="0 0 1000 500" preserveAspectRatio="xMidYMid meet" role="img" aria-label="World map of AI safety and evaluation organisations">
-        <defs>
-          <linearGradient id="landGradient" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="500">
-            <stop offset="0" stop-color="#6b764a"/>
-            <stop offset="0.28" stop-color="#8d9466"/>
-            <stop offset="0.55" stop-color="#b0a276"/>
-            <stop offset="0.8" stop-color="#d6bd97"/>
-            <stop offset="1" stop-color="#e6d9c0"/>
-          </linearGradient>
-          <filter id="reliefFilter" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
-            <feTurbulence type="fractalNoise" baseFrequency="0.014 0.02" numOctaves="4" seed="9" result="noise"/>
-            <feDiffuseLighting in="noise" surfaceScale="2.2" diffuseConstant="1" lighting-color="#ffffff" result="lit">
-              <feDistantLight azimuth="315" elevation="48"/>
-            </feDiffuseLighting>
-            <feComponentTransfer in="lit" result="soft">
-              <feFuncR type="linear" slope="0.5" intercept="0.5"/>
-              <feFuncG type="linear" slope="0.5" intercept="0.5"/>
-              <feFuncB type="linear" slope="0.5" intercept="0.5"/>
-            </feComponentTransfer>
-            <feBlend in="SourceGraphic" in2="soft" mode="multiply"/>
-          </filter>
-          <pattern id="landRelief" patternUnits="userSpaceOnUse" x="0" y="0" width="1000" height="500">
-            <rect x="0" y="0" width="1000" height="500" fill="url(#landGradient)" filter="url(#reliefFilter)"/>
-          </pattern>
-        </defs>
         <g id="viewport">
           <g id="countries"></g>
-          <g id="countryLabels"></g>
           <g id="markers"></g>
         </g>
       </svg>
@@ -395,7 +358,6 @@
       const SVG_NS = "http://www.w3.org/2000/svg";
       const map = document.getElementById("map");
       const countriesEl = document.getElementById("countries");
-      const countryLabelsEl = document.getElementById("countryLabels");
       const markersEl = document.getElementById("markers");
       const filtersEl = document.getElementById("filters");
       const countEl = document.getElementById("count");
@@ -435,10 +397,6 @@
             const label = node.querySelector(".bubble-label");
             label.setAttribute("font-size", (10 * scale).toFixed(2));
           }
-        });
-        countryLabelsEl.querySelectorAll(".country-label").forEach(label => {
-          label.setAttribute("font-size", (5.5 * scale).toFixed(2));
-          label.setAttribute("stroke-width", (1.1 * scale).toFixed(2));
         });
       }
 
@@ -783,52 +741,6 @@
         detailCard.style.display = "block";
       }
 
-      function renderCountryLabels() {
-        countryLabelsEl.innerHTML = "";
-        const skip = new Set(["Antarctica"]);
-        (WORLD_COUNTRIES || []).forEach((c, i) => {
-          if (skip.has(c.name)) return;
-          const path = countriesEl.children[i];
-          if (!path) return;
-          const b = path.getBBox();
-          // Skip tiny countries to avoid clutter; they still have borders.
-          if (b.width < 6 || b.height < 3) return;
-          // A few manual nudges for better readability on this projection.
-          const nudges = {
-            "United States of America": [15, 5],
-            "Russia": [-40, 10],
-            "Canada": [-10, 8],
-            "Norway": [-8, 8],
-            "France": [5, -4],
-            "United Kingdom": [-5, -4],
-            "Indonesia": [0, -2],
-            "Japan": [5, 0],
-            "Brazil": [0, 0],
-            "Chile": [-3, 5],
-            "China": [-5, 0],
-            "India": [-2, 2],
-            "Australia": [0, 0],
-            "Greenland": [0, 0]
-          };
-          const nudge = nudges[c.name] || [0, 0];
-          const x = b.x + b.width / 2 + nudge[0];
-          const y = b.y + b.height / 2 + nudge[1];
-          const name = c.name === "United States of America" ? "United States" :
-                       c.name === "United Republic of Tanzania" ? "Tanzania" :
-                       c.name === "Democratic Republic of the Congo" ? "DR Congo" :
-                       c.name === "Dominican Rep." ? "Dominican Rep." :
-                       c.name === "Central African Rep." ? "CAR" :
-                       c.name === "Côte d'Ivoire" ? "Cote d'Ivoire" :
-                       c.name === "Bosnia and Herz." ? "Bosnia" :
-                       c.name === "S. Sudan" ? "S. Sudan" :
-                       c.name;
-          const label = el("text", { class: "country-label", x: x.toFixed(1), y: y.toFixed(1) }, name);
-          // Hide labels that would be too wide for the country shape.
-          if (name.length > 10 && b.width < name.length * 1.7) return;
-          countryLabelsEl.appendChild(label);
-        });
-      }
-
       function init(data) {
         organisations = data.organisations;
         const byPoint = new Map();
@@ -842,7 +754,6 @@
         groups = [...byPoint.values()];
 
         (WORLD_COUNTRIES || []).forEach(c => countriesEl.appendChild(el("path", { class: "country", d: c.d })));
-        renderCountryLabels();
         renderLegend();
         renderFilters();
         renderMarkers();
